@@ -3,21 +3,21 @@ This code can be found within the repository, under code. Look for the R file wi
 The purpose of this code is to download and format a list of all facilities and outfalls within Virginia. It queries ECHO to extract data between a certain date range and develop a list of state facilities. It then filters these facilities to those with reporting discharge data using ECHO's parameter codes. Finally, it uses each facility ID to find any outfalls at that facility with reporting discharge data and develops summary tables based on their flow rates and data availability.
 
 Although the code itself is commented, the following blocks step through the more complicated components of the interface program:
-Loop #1: Use the sourceIDs generated from the list of ECHO facilities to develop some basic summary statistics. Read the effluent data file for each facility and extract outfall feature numbers and monitoring dates. Can optionally filter for discharge using the parameter code
-    for (i in 1:length(a$SourceID)) {
-      sourceID<-a$SourceID[i]
-      uri_effluent<-paste0("https://ofmpub.epa.gov/echo/eff_rest_services.download_effluent_chart?        
-    p_id=",sourceID,"&start_date=",startDate,"&end_date=",endDate)
-      b<-read.csv(uri_effluent,stringsAsFactors = F)
-      b<-b[b$parameter_code==50050,]
-      b$monitoring_period_end_date<-as.Date(as.POSIXct(b$monitoring_period_end_date,"EST",format='%m/%d/%Y'))
-      data_length[i]<-length(unique(b$monitoring_period_end_date))
-      if (data_length[i]>0){
-        date_min[i]<-min(b$monitoring_period_end_date)
-        date_max[i]<-max(b$monitoring_period_end_date)
-        outfalls[i]<-length(unique(b$perm_feature_nmbr))
-      }
-    }
+Loop #1: Use the sourceIDs generated from the list of ECHO facilities to develop some basic summary statistics. Read the effluent data file for each facility and extract outfall feature numbers and monitoring dates. Can optionally filter for > discharge using the parameter code
+>     for (i in 1:length(a$SourceID)) {
+>       sourceID<-a$SourceID[i]
+>       uri_effluent<-paste0("https://ofmpub.epa.gov/echo/eff_rest_services.download_effluent_chart?        
+>     p_id=",sourceID,"&start_date=",startDate,"&end_date=",endDate)
+>       b<-read.csv(uri_effluent,stringsAsFactors = F)
+>       b<-b[b$parameter_code==50050,]
+>       b$monitoring_period_end_date<-as.Date(as.POSIXct(b$monitoring_period_end_date,"EST",format='%m/%d/%Y'))
+>       data_length[i]<-length(unique(b$monitoring_period_end_date))
+>       if (data_length[i]>0){
+>         date_min[i]<-min(b$monitoring_period_end_date)
+>         date_max[i]<-max(b$monitoring_period_end_date)
+>         outfalls[i]<-length(unique(b$perm_feature_nmbr))
+>       }
+>     }
 
 Loop #2: Look into the effluent data from each individual outfall to confirm data is present in ECHO and to develop a list of feature identifiers that can be fed into ECHO or combined with facility ID to create a VPDES outfall number
     for (i in 1:length(DMR_summary$SourceID)){
