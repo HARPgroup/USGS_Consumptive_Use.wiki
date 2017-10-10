@@ -20,23 +20,23 @@ Loop #1: Use the sourceIDs generated from the list of ECHO facilities to develop
 >     }
 
 Loop #2: Look into the effluent data from each individual outfall to confirm data is present in ECHO and to develop a list of feature identifiers that can be fed into ECHO or combined with facility ID to create a VPDES outfall number
-    for (i in 1:length(DMR_summary$SourceID)){
-      sourceID<-as.character(DMR_summary$SourceID[i])
-      uri_effluent<-paste0("https://ofmpub.epa.gov/echo/eff_rest_services.download_effluent_chart?    p_id=",sourceID,"&start_date=",startDate,"&end_date=",endDate)
-      b<-read.csv(uri_effluent,stringsAsFactors = F)
-      b<-b[b$parameter_code==50050,]
-      features<-unique(b$perm_feature_nmbr)
-      for (j in 1:length(features)){
-        if(!is.na(as.numeric(features[j]))){
-          addedzeroes<-paste(rep(0,3-nchar(features[j])),collapse = '')
-          features[j]<-paste0(addedzeroes,as.character(features[j]))
-        } else{
-          features[j]<-as.character(features[j])
-        }
-      }
-      VAID<-paste0(sourceID,features)
-      sourceID<-rep(sourceID,length(VAID))
-      feat_num<-c(feat_num,features)
-      VPDESID<-c(VPDESID,VAID)
-      ECHOID<-c(ECHOID,sourceID)
-    }
+>     for (i in 1:length(DMR_summary$SourceID)){
+>       sourceID<-as.character(DMR_summary$SourceID[i])
+>       uri_effluent<-paste0("https://ofmpub.epa.gov/echo/eff_rest_services.download_effluent_chart?    p_id=",sourceID,"&start_date=",startDate,"&end_date=",endDate)
+>       b<-read.csv(uri_effluent,stringsAsFactors = F)
+>       b<-b[b$parameter_code==50050,]
+>       features<-unique(b$perm_feature_nmbr)
+>       for (j in 1:length(features)){
+>         if(!is.na(as.numeric(features[j]))){
+>           addedzeroes<-paste(rep(0,3-nchar(features[j])),collapse = '')
+>           features[j]<-paste0(addedzeroes,as.character(features[j]))
+>         } else{
+>           features[j]<-as.character(features[j])
+>         }
+>       }
+>       VAID<-paste0(sourceID,features)
+>       sourceID<-rep(sourceID,length(VAID))
+>       feat_num<-c(feat_num,features)
+>       VPDESID<-c(VPDESID,VAID)
+>       ECHOID<-c(ECHOID,sourceID)
+>     }
