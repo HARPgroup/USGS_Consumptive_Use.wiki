@@ -18,7 +18,7 @@ Block #1: Generate a list of facilities from ECHO using user-defined state/date 
 >     a<-read.csv(uri_summary,stringsAsFactors = F)
 >     rm(uri_summary,uri_query,ECHO_query,ECHO_xml,QID)
 
-Loop #3: The most complicated loop in the code, loop 3 again uses the effluent data from every outfall generated in loop #2 to analyze mean discharge. It also investigates data availability, tracking which statistics each outfall measures and the permit limits set upon them by VPDES. A series of if-else statements are used to ensure data is properly being captured by taking the median limit value of the latest permit (in case of typos, R's "unique" command cannot identify a single limit alone).
+Block #2: The most complicated portion in the code, this loop generates a list of all outfalls from the facilities generated above and then finds every ECHO statistic related to them. The below code blocks help demonstrate this process. First, the code looks at given facility ID and downloads all data related to that faicility. It then formats outfall IDs in a manner congruent to that used in VPDES for all facilities with water related data (parameter code 50050).
 >      for (i in 1:length(a$SourceID)) {
 >        sourceID<-a$SourceID[i]
 >        uri_effluent<-paste0("https://ofmpub.epa.gov/echo/eff_rest_services.download_effluent_chart?p_id=",sourceID,"&start_date=",startDate,"&end_date=",endDate)
@@ -38,6 +38,7 @@ Loop #3: The most complicated loop in the code, loop 3 again uses the effluent d
 >              features[j]<-as.character(features[j])
 >            }
 >          }
+Block #3: The most important part of the code, this continuation on the above loop (note lack of closure) to populate a self-expanding vector with the ID of all outfalls in ECHO as well as all the reported statistics for that outfall. It does this by looking at the data extracted above for a given facility and the list of formatted outfall IDs generated above. It then looks at all unique statistical code values one at a time, slowly adding limit, averaged statistic values, and the description of that code as it goes
 >          for (k in 1:length(features)){
 >            outfall<-as.character(features[k])
 >            bspec<-b[b$perm_feature_nmbr==featuresID[k],]
