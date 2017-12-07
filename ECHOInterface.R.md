@@ -4,20 +4,19 @@ The purpose of this code is to download and format a list of all facilities and 
 
 Although the code itself is commented, the following blocks step through the more complicated components of the interface program:
 Loop #1: Use the sourceIDs generated from the list of ECHO facilities to develop some basic summary statistics. Read the effluent data file for each facility and extract outfall feature numbers and monitoring dates. Can optionally filter for > discharge using the parameter code
->     for (i in 1:length(a$SourceID)) {
->       sourceID<-a$SourceID[i]
->       uri_effluent<-paste0("https://ofmpub.epa.gov/echo/eff_rest_services.download_effluent_chart?        
->     p_id=",sourceID,"&start_date=",startDate,"&end_date=",endDate)
->       b<-read.csv(uri_effluent,stringsAsFactors = F)
->       b<-b[b$parameter_code==50050,]
->       b$monitoring_period_end_date<-as.Date(as.POSIXct(b$monitoring_period_end_date,"EST",format='%m/%d/%Y'))
->       data_length[i]<-length(unique(b$monitoring_period_end_date))
->       if (data_length[i]>0){
->         date_min[i]<-min(b$monitoring_period_end_date)
->         date_max[i]<-max(b$monitoring_period_end_date)
->         outfalls[i]<-length(unique(b$perm_feature_nmbr))
->       }
->     }
+`library(XML)`
+`library(RCurl)`
+`state<-"VA"`
+`startDate<-"01/01/2016"`
+`endDate<-"12/31/2016"`
+`uri_query<-paste0("https://ofmpub.epa.gov/echo/cwa_rest_services.get_facilities?output=XML&p_st=",state,"&p_tribedist=0")`
+`ECHO_xml<-getURL(uri_query)`
+`ECHO_query<-xmlParse(ECHO_xml)`
+`QID<-xmlToList(ECHO_query)`
+`QID<-QID$QueryID`
+`uri_summary<-paste0("https://ofmpub.epa.gov/echo/cwa_rest_services.get_download?output=CSV&qid=",QID)`
+`a<-read.csv(uri_summary,stringsAsFactors = F)`
+`rm(uri_summary,uri_query,ECHO_query,ECHO_xml,QID)`
 
 Loop #2: Look into the effluent data from each individual outfall to confirm data is present in ECHO and to develop a list of feature identifiers that can be fed into ECHO or combined with facility ID to create a VPDES outfall number
 >     for (i in 1:length(DMR_summary$SourceID)){
