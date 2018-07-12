@@ -109,5 +109,3 @@ Number of Months | Reporting Frequency
 varkey | vardesc | uses (prop or ts)
 --- | ---  | ---  
 dmr_flag_units| Suspected unit converson, flagged when ECHO > 10.0 * VPDES Limit or 100 * Median| timeseries
-
-![image](https://user-images.githubusercontent.com/4571170/42531183-55b349f2-8451-11e8-89d1-00d9fcbe3386.png)
