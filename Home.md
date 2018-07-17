@@ -49,10 +49,9 @@ M.S Biological Systems Engineering | Virginia Tech | 2019
 
 <mccartma@vt.edu>
 
-## Files
-Code
+## Visual Mapping of Scripts
 
-Documentation
+![](https://github.com/mccartma/USGS_Consumptive_Use/blob/master/Script_Mapping/Morgan%20Code%20Flow%20Chart.jpg)
 
 ### R scripts
 ECHOInterface.R 
