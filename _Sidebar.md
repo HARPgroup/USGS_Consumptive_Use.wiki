@@ -14,7 +14,7 @@
 * [Mapping Diagrams]
 
 #### Quality Assurance and Control
-* [Flagging Suspicious Entries]
+* [Flagging Mechanisms]
 
 #### VAHydro to NWIS Exporting
 * [Site Specific Water Use Data System (SWUDS)]
@@ -26,6 +26,6 @@
 [ECHOvsVPDES.R]:https://github.com/mccartma/USGS_Consumptive_Use/wiki/Data-Dictionaries:-ECHOvsVPDES.R
 [Mapping Structure]:https://github.com/mccartma/USGS_Consumptive_Use/wiki/ECHO-to-VAHydro:-Mapping
 [Mapping Diagrams]:https://github.com/mccartma/USGS_Consumptive_Use/wiki/ECHO-to-VAHydro:-Mapping-Diagrams
-[Flagging Suspicious Entries]:https://github.com/mccartma/USGS_Consumptive_Use/wiki/QA-QC:-Flagging-Suspicious-Entries
+[Flagging Mechanisms]:https://github.com/mccartma/USGS_Consumptive_Use/wiki/QA-QC:-Flagging-Suspicious-Entries
 [Site Specific Water Use Data System (SWUDS)]:https://github.com/mccartma/USGS_Consumptive_Use/wiki/Site-Specific-Water-Use-Data-System-(SWUDS)
 [USGS Water Use Databases]:https://github.com/mccartma/USGS_Consumptive_Use/wiki/USGS-Water-Use-Databases
