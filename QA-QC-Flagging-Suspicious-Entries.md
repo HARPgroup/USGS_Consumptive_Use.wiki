@@ -1,4 +1,8 @@
-### Variable Definitions (proposed)
-varkey | vardesc | uses (prop or timeseries)
+### Flagging Mechanisms
+Flag | Description | Use
 --- | ---  | ---  
-dmr_flag_units| Suspected unit converson, flagged when ECHO > 10.0 * VPDES Limit or 100 * Median| timeseries
+VPDES Design Flow = 0 MGD | Facilities with a reported design flow of 0 MGD (From VPDES Individual Permit Spreadsheet | Facility Attribute
+--- | --- | ---
+ECHO Flows > VPDES Design Flow | Reported effluents that exceed the design flow of the discharging facility | DMR Attribute
+
+
