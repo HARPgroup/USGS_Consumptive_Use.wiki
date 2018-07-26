@@ -1,4 +1,3 @@
-##Flagging suspicious data
 ### Variable Definitions (proposed)
 varkey | vardesc | uses (prop or timeseries)
 --- | ---  | ---  
