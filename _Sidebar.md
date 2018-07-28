@@ -3,7 +3,7 @@
 [Introduction][Home]
 
 #### Script Mark Down Documents
-* [ECHOInterface.R]
+* [ECHOInterface.md]
 
 #### Data Dictionaries
 * [ECHOInterface.R]
@@ -21,7 +21,7 @@
 * [USGS Water Use Databases]
 
 [Home]:https://github.com/mccartma/USGS_Consumptive_Use/wiki/Home
-[ECHOInterface.R]:https://github.com/mccartma/USGS_Consumptive_Use/wiki/Mark-Down-Documents:-ECHOInterface.R
+[ECHOInterface.md]:https://github.com/mccartma/USGS_Consumptive_Use/wiki/Mark-Down-Documents:-ECHOInterface.R
 [ECHOInterface.R]:https://github.com/mccartma/USGS_Consumptive_Use/wiki/Data-Dictionaries:-ECHOInterface.R
 [ECHOvsVPDES.R]:https://github.com/mccartma/USGS_Consumptive_Use/wiki/Data-Dictionaries:-ECHOvsVPDES.R
 [Mapping Structure]:https://github.com/mccartma/USGS_Consumptive_Use/wiki/ECHO-to-VAHydro:-Mapping
