@@ -23,7 +23,7 @@
 
 [Home]:https://github.com/mccartma/USGS_Consumptive_Use/wiki/Home
 [ECHOInterface.md]:https://github.com/mccartma/USGS_Consumptive_Use/wiki/Mark-Down-Documents:-ECHOInterface.R
-[ECHO_Timeseries.md]:
+[ECHO_Timeseries.md]:https://github.com/mccartma/USGS_Consumptive_Use/wiki/ECHO_Timeseries.md
 [ECHOInterface.R]:https://github.com/mccartma/USGS_Consumptive_Use/wiki/Data-Dictionaries:-ECHOInterface.R
 [ECHOvsVPDES.R]:https://github.com/mccartma/USGS_Consumptive_Use/wiki/Data-Dictionaries:-ECHOvsVPDES.R
 [Mapping Structure]:https://github.com/mccartma/USGS_Consumptive_Use/wiki/ECHO-to-VAHydro:-Mapping
