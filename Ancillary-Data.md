@@ -3,6 +3,10 @@
 *Mandatory Information** | Non-Mandatory Data | Conditional Mandatory Data**
 |:---:|:---:|:---:|
 
+
+Agency Code (C4)*|Site Number (C1)*|Year Delete Record Indicator (Modify)|Ancillary Type Code*|Ancillary NAICS Code*| Ancillary SIC Code| Data Source Code|Annual Value**|Reporting Unit Name**|Ancillary Comment|January Value**|February Value**|March Value**|	April Value**|	May Value**|June Value**|July Value**|August Value**|September Value**|	October Value**|November Value**|December Value**
+|:---:|:---:|:---:||:---:|:---:|:---:||:---:|:---:|:---:||:---:|:---:|:---:||:---:|:---:|:---:||:---:|:---:|:---:||:---:|:---:|:---:||:---:|:---:|
+
 ### Ancillary Data Tab
 
 Variable| Description| Data Entry Rule
