@@ -1,12 +1,20 @@
 ### Link to [ancillary excel spreadsheet](https://github.com/mccartma/USGS_Consumptive_Use/blob/master/USGS_NWIS/swuds-excel-templates/ancillary.xlsx?raw=true)
 
+Ancillary Data is Dependent on: NWIS Site File and SWUDS Water-Use Site File
+
 *Mandatory Information** | Non-Mandatory Data | Conditional Mandatory Data**
 |:---:|:---:|:---:|
 
 
 ***
 
+### SWUDS Variables 
+
 Agency Code (C4)* | Site Number (C1)* | Year* |Delete Record Indicator (Modify) |Ancillary Type Code* |Ancillary NAICS Code* | Ancillary SIC Code | Data Source Code | Annual Value** |Reporting Unit Name** | Ancillary Comment |January Value** |February Value**| March Value**| April Value**|May Value** |June Value** |July Value** |August Value** |September Value** | October Value** |November Value** |December Value**
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:--:|:---:|:---:|:---:|:---:|
+
+### VAHydro Variables
+
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:--:|:---:|:---:|:---:|:---:|
 
 ### Ancillary Data Tab
