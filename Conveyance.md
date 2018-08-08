@@ -4,7 +4,7 @@
 *Mandatory Information** | Non-Mandatory Data | Conditional Mandatory Data**
 |:---:|:---:|:---:|
 
-### Conveyance Tab
+### Conveyance Data Dictionary
 
 Variable| Definition |Data Entry Rule
 |----------|-------------------------------------------------------------------------------------|-----------------------|
