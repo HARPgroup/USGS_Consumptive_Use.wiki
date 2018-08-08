@@ -23,9 +23,6 @@
 * [USGS Water Use Databases]
 
 #### SWUDS Templates & Mapping Structure
-
-***
-
 + [Ancillary Data]
 + [Contact]
 + [Conveyance]
