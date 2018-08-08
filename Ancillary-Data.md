@@ -1,6 +1,6 @@
-### Link to [ancillary excel spreadsheet](https://github.com/mccartma/USGS_Consumptive_Use/blob/master/USGS_NWIS/swuds-excel-templates/ancillary.xlsx?raw=true)
+### Ancillary Data is Dependent on: NWIS Site File and SWUDS Water-Use Site File
 
-Ancillary Data is Dependent on: NWIS Site File and SWUDS Water-Use Site File
+### Link to [ancillary excel spreadsheet](https://github.com/mccartma/USGS_Consumptive_Use/blob/master/USGS_NWIS/swuds-excel-templates/ancillary.xlsx?raw=true)
 
 *Mandatory Information** | Non-Mandatory Data | Conditional Mandatory Data**
 |:---:|:---:|:---:|
