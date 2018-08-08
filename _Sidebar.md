@@ -23,17 +23,17 @@
 * [USGS Water Use Databases]
 
 #### SWUDS Templates & Mapping Structure
-+ [Ancillary Data]
-+ [Contact]
-+ [Conveyance]
-+ [Owner]
-+ [Permit]
-+ [Population]
-+ [Psite-Quantity]
 + [Site]
-+ [Thermoelectric-Fuel]
-+ [Water-Quantity]
++ [Owner]
++ [Contact]
++ [Permit]
 + [Water-Use Site]
++ [Conveyance]
++ [Water-Quantity]
++ [Place-of-Use Site Quantity]
++ [Population Served]
++ [Ancillary Data]
++ [Thermoelectric-Fuel]
 
 [Home]:https://github.com/mccartma/USGS_Consumptive_Use/wiki/Home
 [ECHOInterface.md]:https://github.com/mccartma/USGS_Consumptive_Use/wiki/Mark-Down-Documents:-ECHOInterface.R
