@@ -15,6 +15,11 @@
 * [Mapping Structure]
 * [Mapping Diagrams]
 
+#### ECHO Data Summary
+
+#### VWUDS Data Summary
+* [Manual Correction of Suspicious VWUDS Source Coordinates]
+
 #### Quality Assurance and Control
 * [Flagging Mechanisms]
 
@@ -46,6 +51,7 @@
 [Flagging Mechanisms]:https://github.com/mccartma/USGS_Consumptive_Use/wiki/QA-QC:-Flagging-Suspicious-Entries
 [Site Specific Water Use Data System (SWUDS)]:https://github.com/mccartma/USGS_Consumptive_Use/wiki/Site-Specific-Water-Use-Data-System-(SWUDS)
 [USGS Water Use Databases]:https://github.com/mccartma/USGS_Consumptive_Use/wiki/USGS-Water-Use-Databases
+[Manual Correction of Suspicious VWUDS Source Coordinates]:USGS_Consumptive_Use/Documentation/Summary_Updated_VWUDS_Coordinates.pdf 
 
 [Ancillary Data]:https://github.com/mccartma/USGS_Consumptive_Use/wiki/Ancillary-Data
 [Contact]:https://github.com/mccartma/USGS_Consumptive_Use/wiki/Contact
