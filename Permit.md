@@ -3,7 +3,7 @@
 *Mandatory Information** | Non-Mandatory Data | Conditional Mandatory Data**
 |:---:|:---:|:---:|
 
-### Site Permit Table
+### Site Permit Data Dictionary
 
 Variable| Definition |Data Entry Rule
 |----------|-------------------------------------------------------------------------------------|------------------------------|
