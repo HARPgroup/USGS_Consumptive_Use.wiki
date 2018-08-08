@@ -3,7 +3,7 @@
 *Mandatory Information** | Non-Mandatory Data | Conditional Mandatory Data**
 |:---:|:---:|:---:|
 
-### Site Owner Table
+### Owner Atrribute Dictionary
 
 Variable| Definition |Data Entry Rule
 |----------|-------------------------------------------------------------------------------------|------------------------------|
