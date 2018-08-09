@@ -27,7 +27,7 @@ Owner Alias Name*|Owner Name*|Owner Phone|Owner Address Line 1|Owner Address Lin
 ### Site Owner Attribute Dictionary
 
 Variable| Definition |Data Entry Rule
-|----------|-------------------------------------------------------------------------------------|------------------------------|
+|----------|-----------------------------------------------------------------------------------------|------------------------------|
 Agency Code (C4)*|A code that references the agency or organization that is the source of the site data.|The site (site number and agency code) must exist in the site file prior to associating owner records to sites.
 Site Number (C1)*|The site identification number.|The site (site number and agency code) must exist in the site and water-use site files prior to associating owner records to sites.
 Delete Record Indicator (Modify)|The delete record indicator is used in modify transactions to indicate which records should be deleted from the database.On a modify operation the delete record indicator can be set to the value '$' or '*' to indicate that the site owner association should be deleted.  One needs to specify the site number, agency code, site owner alias name, and site owner start date. On the delete of a site owner record the system only removes the association of the site to a given party. The system does not delete party records.
