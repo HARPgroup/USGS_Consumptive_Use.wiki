@@ -1,10 +1,29 @@
-### Link to [permit excel spreadsheet](https://github.com/mccartma/USGS_Consumptive_Use/blob/master/USGS_NWIS/swuds-excel-templates/contact.xlsx?raw=true)
+## Permit File Components
+
+The permit file is a logical group (aka view) under SWUDS and GWSI.
+
+***
+
+#### Important Links:
++[Permit template](https://github.com/mccartma/USGS_Consumptive_Use/blob/master/USGS_NWIS/swuds-excel-templates/contact.xlsx?raw=true)
++ [NWIS User Manual](https://pubs.usgs.gov/of/2005/1251/)
 
 *Mandatory Information** | Non-Mandatory Data | Conditional Mandatory Data**
 |:---:|:---:|:---:|
 
-### Site Permit Data Dictionary
 
+***
+
+#### Site Permit Variables
+Agency Code (C4)*|Site Number (C1)*|Delete Record Indicator (Modify)|Permit Name/Number (C121)*|Permit Type Code (C123)*|Permitting Agency (C122)
+|:---:|:---:|:---:|:---:|:---:|:---:|
+
+#### Permit Variables
+Permit Name/Number (C121)*|Permit Type Code (C123)*|Delete Record Indicator (Modify)|Permitting Agency (C122)*|Permit Start Date (C124)|Permit End Date (C125)|Permitted Average Rate Duration Code (C131)|Permitted Average Flow Rate (C128)|Permitted Average Flow Unit (C130)|Permitted Maximum Rate Duration Code (C137)|Permitted Maximum Flow Rate (C134)|Permitted Maximum Flow Unit (C136)|Legal Water Body Name (C127)
+
+***
+
+#### Site Permit Attribute Dictionary 
 Variable| Definition |Data Entry Rule
 |----------|-------------------------------------------------------------------------------------|------------------------------|
 Agency Code (C4)*|A code that references the agency or organization that is the source of the site data.|The site (site number and agency code) must exist in the site and water-use site files prior to associating permit records to sites.
@@ -14,7 +33,7 @@ Permit Name/Number (C121)*|Permit name or number.|Enter any text string to be us
 Permit Type Code (C123)*|Permit type code.|Enter a valid permit code. The reference list PERMIT_CD contains a list of valid permit codes. This reference list is a nationally standard list.
 Permitting Agency (C122)*|The agency code of the agency that assigned or issued the permit.|Enter the agency code of the agency that assigned or issued the permit. The agency code must exist in the NWIS AGENCY table.
 
-### Permit Table
+#### Permit Attribute Table
 
 Variable| Definition |Data Entry Rule
 |----------|-------------------------------------------------------------------------------------|------------------------------|
