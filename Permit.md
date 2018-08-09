@@ -20,6 +20,7 @@ Agency Code (C4)*|Site Number (C1)*|Delete Record Indicator (Modify)|Permit Name
 
 #### Permit Variables
 Permit Name/Number (C121)*|Permit Type Code (C123)*|Delete Record Indicator (Modify)|Permitting Agency (C122)*|Permit Start Date (C124)|Permit End Date (C125)|Permitted Average Rate Duration Code (C131)|Permitted Average Flow Rate (C128)|Permitted Average Flow Unit (C130)|Permitted Maximum Rate Duration Code (C137)|Permitted Maximum Flow Rate (C134)|Permitted Maximum Flow Unit (C136)|Legal Water Body Name (C127)
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 
 ***
 
