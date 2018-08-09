@@ -14,12 +14,13 @@ The owner file is a logical group (aka view) under SWUDS and GWSI.
 
 ***
 
-### Site Owner Variables
+#### Site Owner Variables
 Agency Code (C4)*|Site Number (C1)*|Delete Record Indicator (Modify)|Site Owner Alias Name*|Site Owner Type Code*|Site Owner Contact Alias Name|Site Owner Start Date*|Site Owner End Date| Edit Site Owner Alias Name (Modify)**|Edit Site Owner Start Date (Modify)**
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 
-### Owner Variables
-
+#### Owner Variables
+Owner Alias Name*|Owner Name*|Owner Phone|Owner Address Line 1|Owner Address Line 2|Owner City|Owner Postal Code|Owner Zip|Owner Country
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 
 
 ### Site Owner Attribute Dictionary
