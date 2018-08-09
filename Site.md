@@ -15,7 +15,6 @@ The Site file acts as the unifying element of NWIS. It stores the location and g
 *Mandatory Information** | Non-Mandatory Data | Conditional Mandatory Data**
 |:---:|:---:|:---:|
 
-
 ***
 
 ### SWUDS Variables
@@ -49,7 +48,6 @@ District Code (C6)*|District code identifies the USGS District that is the sourc
 Country Code (C41)*|Country FIPS code is the Federal Information Processing Standards (FIPS) alpha code for the Country in which the site is located.|The user is required to enter the FIPS country code for a given site as defined by FIPS PUB 10-4: Countries, Dependencies, Areas of Special Sovereignty, and Their Principal Administrative Divisions. 
 State Fips Code (C7)*|State FIPS code is the Federal Information Processing Standards (FIPS) numeric code for the State in which the site is located.|The user is required to enter the state code for a given site.  These codes are found in FIPS PUB5-2. 
 County Fips Code (C8)*|County FIPS code is the Federal Information Processing Standards (FIPS) numeric code for the county or county equivalent in which the site is located.|The user is required to enter the county code for a given site.  These codes are found in FIPS PUB6-4. 
-
 Minor Civil Division Code (C42)|Minor Civil Division code (mcd_cd) is the Census Bureau's code (5-digit number) that are available for states that the Census Bureau does MCD population estimates for. See http://www.census.gov for additional information. The code must be consistent with the state and county FIPS codes that were entered in the site file.|The system validates that the MCD code entered is  consistent with the state and county FIPS codes that were entered in the NWIS site file. The NWIS table MCD contains a list of valid Minor Civil Division codes. The MCD table is a nationally maintained reference list. One Minor Civil Division may be entered for each site.  If the Minor Civil Division code entered is not in the state or county as was entered in the site file then the water-use site record is rejected. A $ can be entered on an modify transaction to blank out any entered value.
 Hydrologic Unit Code (C20)|Hydrologic-unit code (HUC) defines the watershed in which the site is located. The system checks for the existence of the HUC in NWIS table STATE_HUC, and validates that the HUC is a valid code based on the state FIPS code that was entered for the site in the Site File. If the site does not lie within a currently designated hydrologic unit (e.g., offshore wells), the eight-digit code 99999999 may be entered in this field.|The system validates that the hydrologic-unit code (HUC) is a valid code based on the state FIPS code that was entered for the site in the Site File. The system checks for the existence of the HUC in NWIS table STATE_HUC. 
 Basin Code (C801)|Drainage-Basin Code is a two-digit code that further subdivides the hydrologic-unit code.| This two-digit code is defined by the District.
