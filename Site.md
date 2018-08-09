@@ -59,8 +59,7 @@ Data Reliability Code (C3)**|Data reliability code indicates the reliability of 
 Land Net (C13)|Land net location is the legal description of the 10-acre tract in which the site is located.|
 Map Name (C14)|Name of the best available location map on which the site can be located, preferably a USGS topographic quadrangle.|
 Map Scale (C15)|Scale of the map identified in location map.|
-National Water Use Code (C39)|National water-use category code as defined in a NWIS reference list.
-|The national water-use category code must be a valid code in the NWIS reference list NAT_WATER_USE_CD. The code is required for water-use sites. SWUDS frequently uses the setting of national water-use category code for some business rules. The code entered represents the current day use.
+National Water Use Code (C39)|National water-use category code as defined in a NWIS reference list.|The national water-use category code must be a valid code in the NWIS reference list NAT_WATER_USE_CD. The code is required for water-use sites. SWUDS frequently uses the setting of national water-use category code for some business rules. The code entered represents the current day use.
 Primary Use of Site (C23)**|Primary use of site indicates the principal use of the site or the purpose for which the site was constructed.|
 Secondary Use of Site (C301)|Secondary use of site indicates if the site is used for more than one purpose and shows the secondary use here.|
 Tertiary Use of Site Code (C302)|Tertiary use of site indicates a third use of the site, if needed.|
