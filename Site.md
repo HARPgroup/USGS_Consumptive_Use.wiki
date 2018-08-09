@@ -1,6 +1,6 @@
-#### The National Water Information System (NWIS) is comprised of the Ground-Water Site-Inventory (GWSI), Site-Specific Water-Use Data System (SWUDS), Automated Data Processing System (ADAPS), and the Water-Quality System (QWDATA). Site-Specific refers to a specific water source, location of withdrawal, water quantity, and category of use. 
+The National Water Information System (NWIS) is comprised of the Ground-Water Site-Inventory (GWSI), Site-Specific Water-Use Data System (SWUDS), Automated Data Processing System (ADAPS), and the Water-Quality System (QWDATA). Site-Specific refers to a specific water source, location of withdrawal, water quantity, and category of use. 
 
-#### The Site file acts as the unifying element of NWIS. It stores the location and general attributes about a site (for all disciplines). 
+The Site file acts as the unifying element of NWIS. It stores the location and general attributes about a site (for all disciplines). 
 
 ***
 
