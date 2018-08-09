@@ -1,8 +1,8 @@
 ### Site Information is among the first of the views that should be filled out first
 
-### Link to [site excel spreadsheet](https://github.com/mccartma/USGS_Consumptive_Use/blob/master/USGS_NWIS/swuds-excel-templates/site.xlsx?raw=true)
+#### Link to [site template](https://github.com/mccartma/USGS_Consumptive_Use/blob/master/USGS_NWIS/swuds-excel-templates/site.xlsx?raw=true)
 
-### Link to [GWSI User's Manual](https://pubs.usgs.gov/of/2004/1238/)
+#### Link to [GWSI User's Manual](https://pubs.usgs.gov/of/2004/1238/)
 
 *Mandatory Information** | Non-Mandatory Data | Conditional Mandatory Data**
 |:---:|:---:|:---:|
