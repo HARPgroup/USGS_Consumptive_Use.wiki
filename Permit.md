@@ -38,9 +38,9 @@ Permitting Agency (C122)*|The agency code of the agency that assigned or issued 
 
 Variable| Definition |Data Entry Rule
 |----------|-------------------------------------------------------------------------------------|------------------------------|
-Permit Name/Number (C121)*|Permit name or number.
-Permit Type Code (C123)*|Permit type code.
-Delete Record Indicator (Modify)|The delete record indicator is used in modify transactions to indicate which records should be deleted from the database.
+Permit Name/Number (C121)*|Permit name or number.|Enter any text string to be used as the permit number or name. The permit number can be used in place of the U.S. Geological Survey site numbers on output. Typically the permit numbers are unique based on assigner and permit code, however, SWUDS does not force uniqueness.
+Permit Type Code (C123)*|Permit type code.|Enter a valid permit code. The reference list PERMIT_CD contains a list of valid permit codes. This reference list is a nationally standard list.
+Delete Record Indicator (Modify)|The delete record indicator is used in modify transactions to indicate which records should be deleted from the database.|On a modify operation the delete record indicator can be set to the value '$' or '*' to indicate that the site permit association should be deleted.  One needs to specify the site number, agency code, assigner alias name, permit type code, permit number, and a '$' or '*' for delete record indicator to remove the association.
 Permitting Agency (C122)*|The agency code of the agency that assigned or issued the permit.
 Permit Start Date (C124)|Permit start date.|Enter a valid date in the format YYYYMMDD. Where YYYY is the 4-digit year, MM the 2-digit month, and DD is the 2-digit day. For month and day include a leading 0 for values less than 10. SWUDS will convert the date to a valid date field for storeage.
 Permit End Date (C125)|Permit end date.|Enter a valid date in the format YYYYMMDD. Where YYYY is the 4-digit year, MM the 2-digit month, and DD is the 2-digit day. For month and day include a leading 0 for values less than 10. SWUDS will convert the date to a valid date field for storeage.
