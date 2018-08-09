@@ -2,6 +2,8 @@
 
 #### The Site file acts as the unifying element of NWIS. It stores the location and general attributes about a site (for all disciplines). 
 
+***
+
 #### Important Links:
 + [Site template](https://github.com/mccartma/USGS_Consumptive_Use/blob/master/USGS_NWIS/swuds-excel-templates/site.xlsx?raw=true)
 + [GWSI Site File Inventory Coding Instructions](https://pubs.usgs.gov/of/2004/1238/pdf/gwcoding_Sect2-1.pdf)
