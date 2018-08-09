@@ -1,7 +1,17 @@
-### Link to [contact excel spreadsheet](https://github.com/mccartma/USGS_Consumptive_Use/blob/master/USGS_NWIS/swuds-excel-templates/contact.xlsx?raw=true)
+## Contact File Components
+
+The contact file is a logical group (aka view) under SWUDS and GWSI.
+
+***
+#### Important Links: 
+
++ [Contact template](https://github.com/mccartma/USGS_Consumptive_Use/blob/master/USGS_NWIS/swuds-excel-templates/contact.xlsx?raw=true)
++ [NWIS User Manual](https://pubs.usgs.gov/of/2005/1251/)
 
 *Mandatory Information** | Non-Mandatory Data | Conditional Mandatory Data**
 |:---:|:---:|:---:|
+
+***
 
 ### Site Contact Tab
 
