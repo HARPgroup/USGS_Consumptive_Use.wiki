@@ -1,8 +1,12 @@
-#### Site Information is among the first of the views that should be filled out first
+#### The National Water Information System (NWIS) is comprised of the Ground-Water Site-Inventory (GWSI), Site-Specific Water-Use Data System (SWUDS), Automated Data Processing System (ADAPS), and the Water-Quality System (QWDATA). Site-Specific refers to a specific water source, location of withdrawal, water quantity, and category of use. 
+
+#### The Site file acts as the unifying element of NWIS. It stores the location and general attributes about a site (for all disciplines). 
 
 #### Important Links:
 + [Site template](https://github.com/mccartma/USGS_Consumptive_Use/blob/master/USGS_NWIS/swuds-excel-templates/site.xlsx?raw=true)
-+ [GWSI User's Manual](https://pubs.usgs.gov/of/2004/1238/)
++ [GWSI Site File Inventory Coding Instructions](https://pubs.usgs.gov/of/2004/1238/pdf/gwcoding_Sect2-1.pdf)
++ [NWIS User Manual](https://pubs.usgs.gov/of/2005/1251/)
+
 
 *Mandatory Information** | Non-Mandatory Data | Conditional Mandatory Data**
 |:---:|:---:|:---:|
