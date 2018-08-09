@@ -23,6 +23,8 @@ Owner Alias Name*|Owner Name*|Owner Phone|Owner Address Line 1|Owner Address Lin
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 
 
+***
+
 ### Site Owner Attribute Dictionary
 
 Variable| Definition |Data Entry Rule
