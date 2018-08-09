@@ -1,9 +1,28 @@
-### Link to [owner excel spreadsheet](https://github.com/mccartma/USGS_Consumptive_Use/blob/master/USGS_NWIS/swuds-excel-templates/contact.xlsx?raw=true)
+## Owner File Components
+
+The owner file is a logical group (aka view) under SWUDS and GWSI.
+
+***
+
+#### Important Links:
++ [Owner template](https://github.com/mccartma/USGS_Consumptive_Use/blob/master/USGS_NWIS/swuds-excel-templates/contact.xlsx?raw=true)
+
++ [NWIS User Manual](https://pubs.usgs.gov/of/2005/1251/)
 
 *Mandatory Information** | Non-Mandatory Data | Conditional Mandatory Data**
 |:---:|:---:|:---:|
 
-### Site Owner Atrribute Dictionary
+***
+
+### Site Owner Variables
+Agency Code (C4)*|Site Number (C1)*|Delete Record Indicator (Modify)|Site Owner Alias Name*|Site Owner Type Code*|Site Owner Contact Alias Name|Site Owner Start Date*|Site Owner End Date| Edit Site Owner Alias Name (Modify)**|Edit Site Owner Start Date (Modify)**
+|:---:|:---:|:---:|:---:|:---:|:---:|:---|
+
+### Owner Variables
+
+
+
+### Site Owner Attribute Dictionary
 
 Variable| Definition |Data Entry Rule
 |----------|-------------------------------------------------------------------------------------|------------------------------|
@@ -18,7 +37,7 @@ Site Owner End Date|Site owner end date. The last year, month, or day a site was
 Edit Site Owner Alias Name (Modify)**|Used to assign a different site owner alias name to the indicated site owner record. If the wrong owner was assigned to a site owner record use a modify transaction with the edit site owner alias name to assign a different site owner alias name.|Agency code, site number, site owner alias name, and site owner start date are required for the system to find the record to be modified. The edit site owner alias name must exist in the database before the site owner record can be modified.
 Edit Site Owner Start Date (Modify)**|Used to assign a different site owner start date in the indicated site owner record. If the wrong start date was assigned to a site owner record use a modify transaction with the edit site owner start date to assign a different site owner start date.|Agency code, site number, site owner alias name, and site owner start date are required for the system to find the record to be modified.
 
-### Owner Table
+### Owner Attribute Dictionary
 
 Variable| Definition |Data Entry Rule
 |----------|-------------------------------------------------------------------------------------|-----------------------------------|
