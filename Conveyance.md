@@ -1,10 +1,22 @@
-### Link to [conveyence excel spreadsheet](https://github.com/mccartma/USGS_Consumptive_Use/blob/master/USGS_NWIS/swuds-excel-templates/conveyance.xlsx?raw=true)
+## Conveyance File Components
 
+The conveyance file is subsequent to the Water-Use Site file. It tracks water movement from source to facility and visa versa. 
+
+***
+#### Important Links:
++ [Conveyence template](https://github.com/mccartma/USGS_Consumptive_Use/blob/master/USGS_NWIS/swuds-excel-templates/conveyance.xlsx?raw=true)
++ [NWIS User Manual](https://pubs.usgs.gov/of/2005/1251/)
 
 *Mandatory Information** | Non-Mandatory Data | Conditional Mandatory Data**
 |:---:|:---:|:---:|
 
-### Conveyance Data Dictionary
+***
+#### Conveyance Variables
+
+
+***
+
+### Conveyance Attribute Dictionary
 
 Variable| Definition |Data Entry Rule
 |----------|-------------------------------------------------------------------------------------|-----------------------|
