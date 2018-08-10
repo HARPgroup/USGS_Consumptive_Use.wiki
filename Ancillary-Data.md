@@ -14,7 +14,7 @@ Ancillary Data is Dependent on the NWIS Site File and SWUDS Water-Use Site File.
 
 ***
 
-### Ancillary Variables 
+#### Ancillary Variables 
 
 Agency Code (C4)* | Site Number (C1)* | Year* |Delete Record Indicator (Modify) |Ancillary Type Code* |Ancillary NAICS Code* | Ancillary SIC Code | Data Source Code | Annual Value** |Reporting Unit Name** | Ancillary Comment |January Value** |February Value**| March Value**| April Value**|May Value** |June Value** |July Value** |August Value** |September Value** | October Value** |November Value** |December Value**
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:--:|:---:|:---:|:---:|:---:|
