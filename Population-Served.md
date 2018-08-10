@@ -14,7 +14,7 @@ The population file is subsequent to the site and water-use site files. The temp
 ***
 #### Population Self-Served Variables 
 Agency Code (C4)*|Site Number (C1)*|Delete Record Indicator (Modify)|Year*|Population Type Code*|Data Source Code*|Total Population Self Served**|Pop Self Served Comment
-|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:-----:|
 
 
 
