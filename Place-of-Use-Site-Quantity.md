@@ -21,15 +21,37 @@ Agency Code (C4)*|Site Number (C1)*|Year*|Place of Use Site Quantity Type Code*|
 
 
 
-
-
-
-
-
-
-
 ***
 
 #### Place-of-Use Site Quantity Attribute Dictionary 
 Attribute Name | Definition | Data Entry Rules
 |--------------|----------------------------------------|-----------------------------------------------------------------------|
+Agency Code (C4)*|
+Site Number (C1)*|
+Year*|
+Place of Use Site Quantity Type Code*|
+Data Source Code*|
+Method Code*|
+Water Use Subtype Code*|
+Delete Record Indicator (Modify)|
+Accuracy Code*|
+Data Aging Code*|
+Calculated Flag**|
+Preferred Flag*|
+Published Date|
+Place of Use Site Quantity Comment|
+Annual Value**|
+Annual Reporting Unit Name**|
+Monthly Reporting Unit Name**|
+January Value**|
+February Value**|
+March Value**|
+April Value**|
+May Value**|
+June Value**|
+July Value**|
+August Value**|
+September Value**|
+October Value**|
+November Value**|
+December Value**
