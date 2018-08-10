@@ -5,7 +5,7 @@ The owner file is a logical group (aka view) under SWUDS and GWSI.
 ***
 
 #### Important Links:
-+ [Owner template](https://github.com/mccartma/USGS_Consumptive_Use/blob/master/USGS_NWIS/swuds-excel-templates/contact.xlsx?raw=true)
++ [Owner template](https://github.com/mccartma/USGS_Consumptive_Use/blob/master/USGS_NWIS/swuds-excel-templates/owner.xlsx)
 + [NWIS User Manual](https://pubs.usgs.gov/of/2005/1251/)
 
 *Mandatory Information** | Non-Mandatory Data | Conditional Mandatory Data**
