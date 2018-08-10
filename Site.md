@@ -27,7 +27,7 @@ Agency Code (C4)*|Site Number (C1)*|Station Name (C12)*|Site Type Code (C802)*|L
 
 ### Site Attribute Dictionary
 Attribute Name | Definition | Data Entry Rules
-|--------------|-------------------|-----------------------------------------------------------------------|
+|--------------|----------------------------------------|-----------------------------------------------------------------------|
 Agency Code (C4)*| Source agency code identifies the agency that is the source of the data.  The code must exist in the NWIS reference list AGENCY. |The agency code is mandatory and must be a valid agency. Contact GS-W HELP GWSI to request changes to the reference lists AGENCY.
 Site Number (C1)*|Site identification number when combined with the source agency code uniquely identifies the site.| The site identification number is mandatory. See the GWSI User's Manual, or the SWUDS manual, section on Assigning Site Identification Numbers to get the list of rules used to assign site numbers.
 Station Name (C12)*|Station name is locally assigned by the originating agency.|See the GWSI User's Manual for additional information.
