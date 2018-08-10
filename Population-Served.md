@@ -22,6 +22,47 @@ Agency Code (C4)*|Site Number (C1)*|Delete Record Indicator (Modify)|Year*|Groun
 
 
 
+***
+#### Population Self-Served Attribute Dictionary
+Attribute Name | Definition | Data Entry Rules
+|--------------|----------------------------------------|-----------------------------------------------------------------------|
+Agency Code (C4)*|
+Site Number (C1)*|
+Delete Record Indicator (Modify)|
+Year*|
+Population Type Code*|
+Data Source Code*|
+Total Population Self Served**|
+Pop Self Served Comment|
+
+#### Population Served Attribute Dictionary
+Attribute Name | Definition | Data Entry Rules
+|--------------|----------------------------------------|-----------------------------------------------------------------------|
+Agency Code (C4)*|
+Site Number (C1)*|
+Delete Record Indicator (Modify)|
+Year*|
+Ground-Water Factor|
+Population Served Type*|
+State FIPS Code**|
+County FIPS Code**|
+Hydrologic Unit Code**|
+Data Source Code*|
+Annual Population**|
+January Population**|
+February Population**|
+March Population**|	
+April Population**|	
+May Population**|	
+June Population**|
+July Population**|	
+August Population**|
+September Population**|
+October Population**|
+November Population**|
+December Population**|
+Pop-Served Comment|
+
 
 
 
