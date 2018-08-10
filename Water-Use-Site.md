@@ -1,6 +1,6 @@
 ## Water-Use Site File Components
 
-The Water-Use Site is subsequent to the Site, Owner, Owner Contact, Contact, and Permit files. 
+The Water-Use Site is subsequent to the Site, Owner, Owner Contact, Contact, and Permit files. Information within this file is then tracked by the Conveyance, Water Quantity, Place-of-Use Site Quantity, Population Served, Ancillary Data, and Thermoelectric Fuel files. 
 
 ***
 
