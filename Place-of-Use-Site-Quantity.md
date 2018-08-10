@@ -56,4 +56,4 @@ August Value**|The reported or original value for the month of August entered by
 September Value**|The reported or original value for the month of September entered by the user.|The user must enter at least one original or reported monthly value or an annual value.
 October Value**|The reported or original value for the month of October entered by the user.|The user must enter at least one original or reported monthly value or an annual value.
 November Value**|The reported or original value for the month of November entered by the user.|The user must enter at least one original or reported monthly value or an annual value.
-December Value**The reported or original value for the month of December entered by the user.|The user must enter at least one original or reported monthly value or an annual value.
+December Value**|The reported or original value for the month of December entered by the user.|The user must enter at least one original or reported monthly value or an annual value.
