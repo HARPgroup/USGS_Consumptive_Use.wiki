@@ -5,7 +5,7 @@ The permit file is a logical group (aka view) under SWUDS and GWSI.
 ***
 
 #### Important Links:
-+ [Permit template](https://github.com/mccartma/USGS_Consumptive_Use/blob/master/USGS_NWIS/swuds-excel-templates/permit.xlsx)
++ [Permit template](https://github.com/mccartma/USGS_Consumptive_Use/raw/master/USGS_NWIS/swuds-excel-templates/permit.xlsx)
 + [NWIS User Manual](https://pubs.usgs.gov/of/2005/1251/)
 
 *Mandatory Information** | Non-Mandatory Data | Conditional Mandatory Data**
