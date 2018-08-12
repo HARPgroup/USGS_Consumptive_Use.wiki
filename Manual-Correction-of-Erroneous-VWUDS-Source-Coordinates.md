@@ -90,5 +90,4 @@
 ![](https://github.com/mccartma/USGS_Consumptive_Use/blob/master/Documentation/QAQC/Manual%20Correction%20of%20Coordinates/Summary_Updated_VWUDS_Coordinates-90.jpg)
 ![](https://github.com/mccartma/USGS_Consumptive_Use/blob/master/Documentation/QAQC/Manual%20Correction%20of%20Coordinates/Summary_Updated_VWUDS_Coordinates-91.jpg)
 ![](https://github.com/mccartma/USGS_Consumptive_Use/blob/master/Documentation/QAQC/Manual%20Correction%20of%20Coordinates/Summary_Updated_VWUDS_Coordinates-92.jpg)
-![](https://github.com/mccartma/USGS_Consumptive_Use/blob/master/Documentation/QAQC/Manual%20Correction%20of%20Coordinates/Summary_Updated_VWUDS_Coordinates-93.jpg)
-![](https://github.com/mccartma/USGS_Consumptive_Use/blob/master/Documentation/QAQC/Manual%20Correction%20of%20Coordinates/Summary_Updated_VWUDS_Coordinates-94.jpg)
+![]
