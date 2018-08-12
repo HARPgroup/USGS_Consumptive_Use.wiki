@@ -55,7 +55,7 @@
 
 [VAHydro Drupal Entities]:https://github.com/mccartma/USGS_Consumptive_Use/wiki/VAHydro-Drupal-Entities
 
-[Manual Correction of Suspicious VWUDS Source Coordinates]:https://github.com/mccartma/USGS_Consumptive_Use/blob/mccartma/Documentation/Summary_Updated_VWUDS_Coordinates.pdf
+[Manual Correction of Suspicious VWUDS Source Coordinates]:https://github.com/mccartma/USGS_Consumptive_Use/wiki/Manual-Correction-of-Erroneous-VWUDS-Source-Coordinates
 
 [Site]:https://github.com/mccartma/USGS_Consumptive_Use/wiki/Site
 [Ancillary Data]:https://github.com/mccartma/USGS_Consumptive_Use/wiki/Ancillary-Data
