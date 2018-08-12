@@ -1,1 +1,0 @@
-![]https://github.com/mccartma/USGS_Consumptive_Use/blob/mccartma/Documentation/Summary_Updated_VWUDS_Coordinates.pdf
