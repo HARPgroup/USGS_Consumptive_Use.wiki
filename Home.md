@@ -12,7 +12,7 @@ This project has two objectives. The first is to develop a set of data retrieval
 
 ##### Robert Burgholzer
 
-Surface Water Modeler | Office of Water Supply | Virginia Department of Environmental Quality
+Senior Surface Water Modeler | Office of Water Supply | Virginia Department of Environmental Quality
 
 <Robert.Burgholzer@deq.virginia.gov>
     
