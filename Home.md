@@ -18,7 +18,7 @@ Senior Surface Water Modeler | Office of Water Supply | Virginia Department of E
     
 ##### Joseph Kleiner
 
-Senior Surface Water Modeler | Virginia Department of Environmental Quality
+Senior Surface Water Modeler | Office of Water Supply | Virginia Department of Environmental Quality
 
 B.S. Biological Systems Engineering | Virginia Tech | 2016
 
