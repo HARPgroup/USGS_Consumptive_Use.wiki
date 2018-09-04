@@ -22,7 +22,7 @@ Agency Code (C4)*|Site Number (C1)*|Station Name (C12)*|Site Type Code (C802)*|L
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 **VDEQ:** *VA087* **EPA:** *USEPA* | **Well ID:** *WELLNO* **Private Wells:** *vdh_hdin* *hydrocode* *hydroid?* | *name* | *ftype* (but reclassify to USGS terms) | *dh_geofield:lat* | *dh_geofield_lon* | Level 1 SGPS Level 2 SGPS Level 3 SGPS Level 4 SGPS hndrth second tenth second half second 3 seconds 5 seconds 10 seconds minute **unknown** | WGS84 (I think! it's what the outfalls are in at least) | Reported | *elev_ft_asl* (in geospatial) | NGVD29 | Reported | unknown | 51 | US | 51 | *usafips_stcofips* (in water_use) | | *huc* (in nhd) | ||||| Checked Poor Location Minimal Unchecked | ||| ftype (reclassify to national water use codes)| Use *ftype* to reclassify: Anode, standy, drain, geothermal, seismic, heat reservoir, mine, unknown, observation, oil or gas, recharge, repressurize, test, unused, wthdrwl/rtrn, withdrawal, waste-disposal, destroyed | | |||||||||||||||EST|Y||
 
-#Mandatory Variables
+#### Mandatory Variables
 
 Agency Code (C4)*| Site Number (C1)* |Station Name (C12)*|Site Type Code (C802)*|District Code (C6)*|Country Code (C41)*|State Fips Code (C7)*|County Fips Code (C8)*|National Water Use Code (C39)*|Time Zone Code (C813)*|Daylight Savings Time Flag (C814)*
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
