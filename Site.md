@@ -25,7 +25,7 @@ Agency Code (C4)*|Site Number (C1)*|Station Name (C12)*|Site Type Code (C802)*|L
 #Mandatory Variables
 Agency Code (C4)*|Site Number (C1)*|Station Name (C12)*|Site Type Code (C802)*|District Code (C6)*|Country Code (C41)*|State Fips Code (C7)*|County Fips Code (C8)*|National Water Use Code (C39)*|Time Zone Code (C813)*|Daylight Savings Time Flag (C814)*
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-*Post-processing:* VDEQ: VA087|DH Feature: HydroID--relationship with facility|DH Feature: Feature Name--relationship with facility| DH Feature: ftype--relationship with facility|
+*Post-processing:* VDEQ: VA087|DH Feature: HydroID--relationship with facility|DH Feature: Feature Name--relationship with facility| DH Feature: ftype--relationship with facility| *Post-processing:*51|*Post-processing:*US|*Post-processing:*51|dH Feature: FIPS Code--relationship with facility|*Post-processing:* based on Site Type Code|*Post-processing:*EST|*Post-processing:*Y|
 ***
 
 ### Site Attribute Dictionary
