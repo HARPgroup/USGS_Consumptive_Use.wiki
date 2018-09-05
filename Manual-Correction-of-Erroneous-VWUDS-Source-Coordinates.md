@@ -1,4 +1,4 @@
-![](https://github.com/mccartma/USGS_Consumptive_Use/blob/master/Documentation/QAQC/Manual%20Correction%20of%20Coordinates/Summary_Updated_VWUDS_Coordinates-01.jpg)
+![](https://github.com/mccartma/USGS_Consumptive_Use/blob/master/Documentation/QAQC/Manual%20Correction%20of%20Coordinates/Updated%20Coordinates%20VWUDS%201982-page-001.jpg)
 ![](https://github.com/mccartma/USGS_Consumptive_Use/blob/master/Documentation/QAQC/Manual%20Correction%20of%20Coordinates/Summary_Updated_VWUDS_Coordinates-02.jpg)
 ![](https://github.com/mccartma/USGS_Consumptive_Use/blob/master/Documentation/QAQC/Manual%20Correction%20of%20Coordinates/Summary_Updated_VWUDS_Coordinates-03.jpg)
 ![](https://github.com/mccartma/USGS_Consumptive_Use/blob/master/Documentation/QAQC/Manual%20Correction%20of%20Coordinates/Summary_Updated_VWUDS_Coordinates-04.jpg)
