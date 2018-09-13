@@ -21,14 +21,14 @@ Agency Code (C4)*|Site Number (C1)*|Delete Record Indicator (Modify)|Site Owner 
 Owner Alias Name*|Owner Name*|Owner Phone|Owner Address Line 1|Owner Address Line 2|Owner City|Owner Postal Code|Owner Zip|Owner Country
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 
-##### Mandatory Information
+#### Mandatory Information
 
 ##### Site Owner
 Agency Code (C4)*|Site Number (C1)*|Site Owner Alias Name*|Site Owner Type Code*|Site Owner Start Date*
 |:---:|:---:|:---:|:---:|:---:|
 
 ###### Owner
-Owner Alias Name| Owner Name
+Owner Alias Name*| Owner Name*
 |:---:|:---:|
 
 ***
