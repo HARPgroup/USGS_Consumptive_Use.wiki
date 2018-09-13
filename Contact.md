@@ -22,6 +22,9 @@ Agency Code (C4)*|Site Number*|Site Contact Alias Name*|Delete Record Indicator|
 Contact Alias Name*|Contact Name*|Contact Phone|Contact Address Line 1|Contact Address Line 2|Contact City|Contact Postal Code|Contact Zip|Contact Country
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 
+#### Mandatory Information 
+Agency Code (C4)*|Site Number*|Site Contact Alias Name*|Contact Alias Name*|Contact Name*
+|:---:|:---:|:---:|:---:|:---:|
 
 ### Site Contact Tab
 
