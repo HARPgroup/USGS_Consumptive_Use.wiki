@@ -13,6 +13,16 @@ The contact file is a logical group (aka view) under SWUDS and GWSI.
 
 ***
 
+
+#### Site Contact
+Agency Code (C4)*|Site Number*|Site Contact Alias Name*|Delete Record Indicator|Site Contact Start Date|Site Contact End Date|Edit Site Contact Alias name|Edit Site Contact Start Date
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+
+#### Contact
+Contact Alias Name*|Contact Name*|Contact Phone|Contact Address Line 1|Contact Address Line 2|Contact City|Contact Postal Code|Contact Zip|Contact Country
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+
+
 ### Site Contact Tab
 
 Variable| Definition |Data Entry Rule
