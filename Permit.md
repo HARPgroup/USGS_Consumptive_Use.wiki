@@ -24,6 +24,11 @@ Permit Name/Number (C121)*|Permit Type Code (C123)*|Delete Record Indicator (Mod
 
 ***
 
+#### Mandatory Information
+Agency Code|Site Number|Permit Name/Number|Permit Type Code|Permitting Agency
+|:---:|:---:|:---:|:---:|:---:|
+
+
 #### Site Permit Attribute Dictionary 
 Variable| Definition |Data Entry Rule
 |----------|-------------------------------------------------------------------------------------|------------------------------|
