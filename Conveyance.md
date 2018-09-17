@@ -16,6 +16,9 @@ The conveyance file is subsequent to the Water-Use Site file. It tracks water mo
 From Agency Code*|From Site Number*|To Agency Code*|To Site Number*|Delete Record Indicator (Modify)|Conveyance Type Code|Capacity Value**|Capacity Reporting Unit Name**
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 
+#### Mandatory
+From Agency Code*|From Site Number*|To Agency Code*|To Site Number*
+|:---:|:---:|:---:|:---:|
 
 ***
 
