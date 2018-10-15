@@ -26,7 +26,7 @@ Unique ID | Facility ID | Facility Name | Type of Facility | State | County | HU
 Unique ID | Facility ID | Facility Name | Type of Facility | State | County | HUC Code | Water Use Category | Permitting Agency | Type of Permit | Permit Number 
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 3753180753344 | 67016 | Tyson Farms, Inc. | Industrial | 51 | 001 | 02080111 | Industrial | VA087 | Allocation/Withdrawal | GW0049900
-Lat/Long in Decimal Degrees | VA Hydro Facility ID | (facility link) DH Feature: Feature Name | 51 | dH Feature: Link Facility to usafips | ??? | (facility link) DH Feature: ftype | VA087 | ??? | (permit link) dH AdminReg Feature: Permit ID 
+Lat/Long in Decimal Degrees | VA Hydro Facility ID | (facility link) DH Feature: Feature Name | 51 | 51 | dH Feature: Link Facility to usafips | ??? | (facility link) DH Feature: ftype | VA087 | ??? | (permit link) dH AdminReg Feature: Permit ID 
 
 
 
