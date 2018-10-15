@@ -28,7 +28,7 @@
 * [USGS Water Use Databases]
 * [VAHydro Drupal Entities]
 
-#### SWUDS Templates & Mapping Structure
+#### SWUDS Templates (irrelevant)
 + [Site]
 + [Owner]
 + [Contact]
@@ -40,6 +40,9 @@
 + [Population Served]
 + [Ancillary Data]
 + [Thermoelectric-Fuel]
+
+#### SWUDS Mapping in VAHydro
++ [Mapping]
 
 [Home]:https://github.com/mccartma/USGS_Consumptive_Use/wiki/Home
 [ECHOInterface.md]:https://github.com/mccartma/USGS_Consumptive_Use/wiki/Mark-Down-Documents:-ECHOInterface.R
@@ -68,4 +71,4 @@
 [Place-of-Use Site Quantity]:https://github.com/mccartma/USGS_Consumptive_Use/wiki/Place-of-Use-Site-Quantity
 [Population Served]:https://github.com/mccartma/USGS_Consumptive_Use/wiki/Population-Served
 [Thermoelectric-Fuel]:https://github.com/mccartma/USGS_Consumptive_Use/wiki/Thermoelectric-Fuel
-
+[Mapping]:
