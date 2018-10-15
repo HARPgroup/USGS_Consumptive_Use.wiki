@@ -29,6 +29,11 @@ Unique ID | Facility ID | Facility Name | Type of Facility | State | County | HU
 Lat/Long in Decimal Degrees | VA Hydro Facility ID | (facility link) DH Feature: Feature Name | 51 | 51 | dH Feature: Link Facility to usafips | ??? | (facility link) DH Feature: ftype | VA087 | ??? | (permit link) dH AdminReg Feature: Permit ID 
 
 
+***
 
+### Annual and monthly water-use data
+
+From Unique Site ID | From HydroID | To Unique Site ID | Water Quantity Code | Water Type Code | Water Use Category | Year | Monthly Reporting Units | Jan Value | Feb Value | Apr Value | May Value | Jun Value | Jul Value | Aug Value | Sep Value | Oct Value | Nov Value | Dec Value 
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:||:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 
 
