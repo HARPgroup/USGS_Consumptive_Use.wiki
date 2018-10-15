@@ -36,4 +36,13 @@ Lat/Long in Decimal Degrees | VA Hydro Facility ID | (facility link) DH Feature:
 From Unique Site ID | From HydroID | To Unique Site ID | Water Quantity Code | Water Type Code | Water Use Category | Year | Monthly Reporting Units | Jan Value | Feb Value | Apr Value | May Value | Jun Value | Jul Value | Aug Value | Sep Value | Oct Value | Nov Value | Dec Value 
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 
+#### Example 
+
+For a withdrawing file, the from unique site will be the source ID and the to ID will be the facility level ID. 
+
+From Unique Site ID | From HydroID | To Unique Site ID | Water Quantity Code | Water Type Code | Water Use Category | Year | Monthly Reporting Units | Jan Value | Feb Value | Apr Value | May Value | Jun Value | Jul Value | Aug Value | Sep Value | Oct Value | Nov Value | Dec Value 
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+375318075334404 | 15 | 3753180753344 | Withdrawal | Ground Water | Industrial | 2011 | Mgal/M | 10.2 | 8.66 | 9.79 | 8.47 | 9.35 | 12.2 | 11.17 | 9.44 | 10.06 | 9.32 | 8.42 | 8.91
+Lat/Long in Decimal Degrees + source number | DH Feature: HydroID | Withdrawal | GW | (facility link) DH Feature: ftype | DH Timeseries: tstime (Date) | Mgal/m | DH TimeSeries: tsvalue (Million Gallon/Month) |DH TimeSeries: tsvalue (Million Gallon/Month) |DH TimeSeries: tsvalue (Million Gallon/Month) |DH TimeSeries: tsvalue (Million Gallon/Month) |DH TimeSeries: tsvalue (Million Gallon/Month) |DH TimeSeries: tsvalue (Million Gallon/Month) |DH TimeSeries: tsvalue (Million Gallon/Month) |DH TimeSeries: tsvalue (Million Gallon/Month) |DH TimeSeries: tsvalue (Million Gallon/Month) |DH TimeSeries: tsvalue (Million Gallon/Month) |DH TimeSeries: tsvalue (Million Gallon/Month) |DH TimeSeries: tsvalue (Million Gallon/Month) 
+
 
