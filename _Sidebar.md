@@ -71,4 +71,4 @@
 [Place-of-Use Site Quantity]:https://github.com/mccartma/USGS_Consumptive_Use/wiki/Place-of-Use-Site-Quantity
 [Population Served]:https://github.com/mccartma/USGS_Consumptive_Use/wiki/Population-Served
 [Thermoelectric-Fuel]:https://github.com/mccartma/USGS_Consumptive_Use/wiki/Thermoelectric-Fuel
-[Mapping]:
+[Mapping]:https://github.com/mccartma/USGS_Consumptive_Use/wiki/Mapping
