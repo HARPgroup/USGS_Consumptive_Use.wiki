@@ -22,7 +22,7 @@ There are three tiers of baseline standard goals. You are allowed to provide a m
 
 Water Use Category| Tier 1 Goals | Tier 2 Goals | Tier 3 Goals
 |:---:|:---:|:---:|:---:|
-Public Supply| | |
+Public Supply| <ul><li>Monthly withdrawals reported by system, water source, and water type.</li> | |
 Industrial| | |
 Irrigation-Crop| | |
 Irrigation-Golf Courses| | |
