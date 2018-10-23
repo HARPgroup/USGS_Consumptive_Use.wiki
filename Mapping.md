@@ -10,23 +10,23 @@ Site HydroID | Facility HydroID | Admin ID | Site Type | Latitude | Longitude | 
 Site HydroID | Facility HydroID | Admin ID | Site Type | Latitude | Longitude | Coordinate Datum | District Code | State FIPS Code | County FIPS | Country Code | Station Name | HUC Code Water Use Category | Primary Use | Aquifer
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 15 | 67016  | 65980  | Well | 37.88931 | -75.56275 | WGS84 | 51 | 51 | 001 | US | #4| 02080111 | Industrial | Withdrawal | ???
-DH Feature: HydroID - Unique Feature ID (DEQ ID of Source)| (facility link) DH Feature: HydroID - Unique Feature ID (Facility ID)|(Fac-Org) DH AdminReg Feature: Dh adminreg feature ID (Admin ID)|(facility link) DH Feature: ftype | Field: Geometry (Latitude) | Field: Geometry (Longitude) | WGS84 | 51 | 51 | Intersect with County FIPS | US | DH Feature: Feature Name (Source Name)| ??? | (facility link) DH Feature: ftype | If source type is well or surface water intake, then primary Use is Withdrawal| ???
+DH Feature: HydroID - Unique Feature ID (DEQ ID of Source)| (facility link) DH Feature: HydroID - Unique Feature ID (Facility ID)|(Fac-Org) DH AdminReg Feature: Dh adminreg feature ID (Admin ID)|(facility link) DH Feature: ftype | Field: Geometry (Latitude) | Field: Geometry (Longitude) | WGS84 | 51 | 51 | Intersect with County FIPS | US | DH Feature: Feature Name (Source Name)| Intersect with HUC Boundaries | (facility link) DH Feature: ftype | If source type is well or surface water intake, then primary Use is Withdrawal| Intersect with Aquifers
 
 
 ***
 
 ### Information about water systems and facilities
 
-Unique ID | Facility ID | Facility Name | Type of Facility | State | County | HUC Code | Water Use Category | Permitting Agency | Type of Permit | Permit Number 
+Facility HydroID | Admin ID | Facility Name | Type of Facility | State | County | HUC Code | Water Use Category | Permitting Agency | Type of Permit | Permit Number 
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 
 
 #### Example
 
-Unique ID | Facility ID | Facility Name | Type of Facility | State | County | HUC Code | Water Use Category | Permitting Agency | Type of Permit | Permit Number 
+Facility HydroID | Admin ID | Facility Name | Type of Facility | State | County | HUC Code | Water Use Category | Permitting Agency | Type of Permit | Permit Number 
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-3753180753344 | 67016 | Tyson Farms, Inc. | Industrial | 51 | 001 | 02080111 | Industrial | VA087 | Allocation/Withdrawal | GW0049900
-Lat/Long in Decimal Degrees | VA Hydro Facility ID | (facility link) DH Feature: Feature Name | 51 | 51 | dH Feature: Link Facility to usafips | ??? | (facility link) DH Feature: ftype | VA087 | ??? | (permit link) dH AdminReg Feature: Permit ID 
+67016  | 65980  | Tyson Farms, Inc. | Industrial | 51 | 001 | 02080111 | Industrial | VA087 | Allocation/Withdrawal | GW0049900
+(facility link) DH Feature: HydroID - Unique Feature ID (Facility ID) | (Fac-Org) DH AdminReg Feature: Dh adminreg feature ID (Admin ID) | (facility link) DH Feature: Feature Name | (facility link) DH Feature: ftype| 51 | 51 | Intersect with County FIPS | Intersect with HUC Boundaries | (facility link) DH Feature: ftype | VA087 | ??? | (permit link) dH AdminReg Feature: Permit ID 
 
 
 ***
