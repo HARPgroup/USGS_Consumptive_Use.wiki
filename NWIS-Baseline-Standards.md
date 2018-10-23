@@ -1,0 +1,1 @@
+![](https://github.com/mccartma/USGS_Consumptive_Use/blob/master/USGS_NWIS/baseline%20standards.PNG)
