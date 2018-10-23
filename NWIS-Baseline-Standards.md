@@ -21,6 +21,7 @@ There are three tiers of baseline standard goals. You are allowed to provide a m
 #### Baseline Standards
 
 Water Use Category| Tier 1 Goals | Tier 2 Goals | Tier 3 Goals
+|:---:|:---:|:---:|:---:|
 Public Supply| | |
 Industrial| | |
 Irrigation-Crop| | |
@@ -33,4 +34,4 @@ Aquaculture| | |
 Commercial| | |
 Hydroelectric Power| | |
 Wastewater Treatment| | |
-|:---:|:---:|:---:|:---:|
+
