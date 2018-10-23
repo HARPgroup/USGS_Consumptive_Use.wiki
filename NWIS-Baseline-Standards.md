@@ -35,6 +35,10 @@ Commercial| <ul><li>Annual and monthly deliveries from public supply for commerc
 Hydroelectric Power| <ul><li>Site-specific, annual and monthly water use (water use to spin turbines) by water source and water type, and the source of the information (plant, govt. agency, etc.).</li></ul>
 Wastewater Treatment| <ul><li>Annual and monthly deliveries from wastewater treatment plants to other users. Specify category delivered to (i.e. industrial, thermoelectric, irrigation, etc.)</li></ul>
 
+
+***
+
+
 Water Use Category| Tier 2 Goals |
 |:---:|:---------------------------------------------------------------------------------------------------------------|
 Public Supply| <ul><li>Site-specific annual and monthly withdrawals (by intake, well, or well field) reported by water source, and by water type.</li><li>Quantity of water purchased between systems, and source(s) of purchased water.</li><li>Quantity of water sold between systems.</li><li> Reporting and/or verification of water deliveries for domestic, commercial, industrial, thermoelectric and other use.</li></ul>
@@ -49,6 +53,10 @@ Aquaculture| <ul><li>Site-specific annual and monthly withdrawals.</li><li>Site-
 Commercial|  <ul><li>Site-specific annual and monthly withdrawals for self-supplied establishments.</li></ul>
 Hydroelectric Power| 
 Wastewater Treatment| 
+
+
+***
+
 
 Water Use Category| Tier 3 Goals |
 |:---:|:---------------------------------------------------------------------------------------------------------|
