@@ -4,7 +4,6 @@ The Water-Use Data and Research Program (WUDR) run by the United States Geologic
 
 The National Water Information System (NWIS) is comprised of the Ground-Water Site-Inventory (GWSI), Site-Specific Water-Use Data System (SWUDS), Automated Data Processing System (ADAPS), and the Water-Quality System (QWDATA). We are concerned with exporting statewide water use data to the SWUDS. Site-Specific refers to a specific water source, location of withdrawal, water quantity, and category of use. Below are the baseline standards of the types of data needed for each water use category.
 
-
 There are three tiers of baseline standard goals. You are allowed to provide a mixture of tier 1, 2, and 3 data. However, tier 1 is the absolute minimum needed for export. 
 
 
@@ -15,3 +14,23 @@ There are three tiers of baseline standard goals. You are allowed to provide a m
 + [Full WUDR Guidelines](https://water.usgs.gov/wausp/wudr/files/WUDR_GuidelinesFY15FY16.docx)
 + [Water Use Terminology](https://water.usgs.gov/watuse/wuglossary.html)
 + [USGS Data-Transfer Guidance](https://water.usgs.gov/wausp/wudr/files/WUDR-USGS-data-transfer-guidance-20170508.docx)
+
+
+***
+
+#### Baseline Standards
+
+Water Use Category| Tier 1 Goals | Tier 2 Goals | Tier 3 Goals
+Public Supply| | |
+Industrial| | |
+Irrigation-Crop| | |
+Irrigation-Golf Courses| | |
+Thermoelectric| | |
+Self-Supplied Domestic*| | |
+Livestock| | |
+Mining| | |
+Aquaculture| | |
+Commercial| | |
+Hydroelectric Power| | |
+Wastewater Treatment| | |
+|:---:|:---:|:---:|:---:|
