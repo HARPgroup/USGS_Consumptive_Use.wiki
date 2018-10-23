@@ -24,9 +24,11 @@ Water Use Category| Tier 1 Goals |
 |:---:|:--------------------------------------------------------------------------------------------------------------|
 Public Supply| <ul><li>Monthly withdrawals reported by system, water source, and water type.</li><li>Deliveries to domestic users from public-supply systems, and populations served.</li><li>Report system information relevant to HUC-8 and county, and groundwater withdrawals with aquifer designation.</li></ul>
 Industrial| <ul><li>Annual withdrawals by facility, reported by water source, by water type, and industry classification.</li><li>Groundwater withdrawals reported with reference to aquifer.</li></ul>
-Irrigation-Crop| 
-Irrigation-Golf Courses|
-Thermoelectric| 
+Irrigation-Crop| <ul><li>Aggregate annual withdrawals reported by water source, by water type, acres irrigated, and method of irrigation.</li><li>Aggregate areas may be sub-county levels, but are feasible to summarize to county or HUC8.</li></ul>
+Irrigation-Golf Courses| <ul><li>Site-specific annual and monthly withdrawals reported by water source, by water type, and acres irrigated.</li><li>Groundwater withdrawals designated by aquifer.</li></ul>
+Thermoelectric| <ul><li>Site-specific, annual and monthly withdrawals, and net power generation reported by cooling-system type (once-through or recirculating), by water source and by water type, and the source of the information (plant, govt. agency, etc.).</li><li>Site-specific return flows.</li></ul>
+
+
 Self-Supplied Domestic*| 
 Livestock| 
 Mining| 
