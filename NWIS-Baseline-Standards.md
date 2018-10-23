@@ -37,7 +37,7 @@ Wastewater Treatment| <ul><li>Annual and monthly deliveries from wastewater trea
 
 Water Use Category| Tier 2 Goals |
 |:---:|:---:|
-Public Supply| <ul><li>Monthly withdrawals reported by system, water source, and water type.</li>
+Public Supply| <ul><li>Site-specific annual and monthly withdrawals (by intake, well, or well field) reported by water source, and by water type.</li><li>Quantity of water purchased between systems, and source(s) of purchased water.</li><li>Quantity of water sold between systems.</li><li> Reporting and/or verification of water deliveries for domestic, commercial, industrial, thermoelectric and other use.</li></ul>
 Industrial|
 Irrigation-Crop| 
 Irrigation-Golf Courses|
