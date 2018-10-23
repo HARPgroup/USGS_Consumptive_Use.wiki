@@ -2,6 +2,7 @@
 
 [Introduction][Home]
 
+### Scripts
 #### Script Mark Down Documents
 * [ECHOInterface.md]
 * [ECHO_Timeseries.md]
@@ -11,6 +12,7 @@
 * [ECHOvsVPDES.R]
 * [ECHO_Timeseries.R]
 
+### Data Sources
 #### ECHO to VAHydro Importing
 * [Mapping Structure]
 * [Mapping Diagrams]
