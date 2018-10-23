@@ -21,7 +21,8 @@
 * [Manual Correction of Suspicious VWUDS Source Coordinates]
 
 #### Quality Assurance and Control
-* [Flagging Mechanisms]
+* [Flagging Mechanisms: VPDES Database]
+* [Flagging Mechanisms: VWUDS Database]
 
 #### VAHydro to NWIS Exporting
 * [Site Specific Water Use Data System (SWUDS)]
@@ -53,7 +54,7 @@
 [ECHO_Timeseries.R]:https://github.com/mccartma/USGS_Consumptive_Use/wiki/Data-Dictionary:-ECHO_Timeseries
 [Mapping Structure]:https://github.com/mccartma/USGS_Consumptive_Use/wiki/ECHO-to-VAHydro:-Mapping
 [Mapping Diagrams]:https://github.com/mccartma/USGS_Consumptive_Use/wiki/ECHO-to-VAHydro:-Mapping-Diagrams
-[Flagging Mechanisms]:https://github.com/mccartma/USGS_Consumptive_Use/wiki/QA-QC:-Flagging-Suspicious-Entries
+[Flagging Mechanisms: VPDES Database]:https://github.com/mccartma/USGS_Consumptive_Use/wiki/QA-QC:-Flagging-Suspicious-Entries
 [Site Specific Water Use Data System (SWUDS)]:https://github.com/mccartma/USGS_Consumptive_Use/wiki/Site-Specific-Water-Use-Data-System-(SWUDS)
 [USGS Water Use Databases]:https://github.com/mccartma/USGS_Consumptive_Use/wiki/USGS-Water-Use-Databases
 
