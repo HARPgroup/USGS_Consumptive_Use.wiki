@@ -2,7 +2,7 @@
 
 [Introduction][Home]
 
-### *Scripts*
+### **Scripts**
 #### Script Mark Down Documents
 * [ECHOInterface.md]
 * [ECHO_Timeseries.md]
