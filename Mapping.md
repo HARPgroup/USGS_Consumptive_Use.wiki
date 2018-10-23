@@ -23,10 +23,10 @@ Facility HydroID | Admin ID | Facility Name | Type of Facility | State | County 
 
 #### Example
 
-Facility HydroID | Admin ID | Facility Name | Type of Facility | State | County | HUC Code | Water Use Category | Permitting Agency | Type of Permit | Permit Number 
+Facility HydroID | Admin ID | Facility Name | Type of Facility | State | County | HUC Code | Water Use Category | Permitting Agency | Type of Permit | 
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 67016  | 65980  | Tyson Farms, Inc. | Industrial | 51 | 001 | 02080111 | Industrial | VA087 | Allocation/Withdrawal | GW0049900
-(facility link) DH Feature: HydroID - Unique Feature ID (Facility ID) | (Fac-Org) DH AdminReg Feature: Dh adminreg feature ID (Admin ID) | (facility link) DH Feature: Feature Name | (facility link) DH Feature: ftype| 51 | 51 | Intersect with County FIPS | Intersect with HUC Boundaries | (facility link) DH Feature: ftype | VA087 | ??? | (permit link) dH AdminReg Feature: Permit ID 
+(facility link) DH Feature: HydroID - Unique Feature ID (Facility ID) | (Fac-Org) DH AdminReg Feature: Dh adminreg feature ID (Admin ID) | (facility link) DH Feature: Feature Name | (facility link) DH Feature: ftype| 51 | 51 | Intersect with County FIPS | Intersect with HUC Boundaries | (facility link) DH Feature: ftype | VA087 | ??? |
 
 
 ***
