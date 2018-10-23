@@ -74,4 +74,4 @@
 [Population Served]:https://github.com/mccartma/USGS_Consumptive_Use/wiki/Population-Served
 [Thermoelectric-Fuel]:https://github.com/mccartma/USGS_Consumptive_Use/wiki/Thermoelectric-Fuel
 [Mapping]:https://github.com/mccartma/USGS_Consumptive_Use/wiki/Mapping
-[Baseline Standards]:
+[Baseline Standards]:https://github.com/mccartma/USGS_Consumptive_Use/wiki/NWIS-Baseline-Standards
