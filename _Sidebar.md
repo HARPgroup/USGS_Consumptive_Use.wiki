@@ -24,10 +24,14 @@
 * [Flagging Mechanisms: VPDES Database]
 * [Flagging Mechanisms: VWUDS Database]
 
-#### VAHydro to NWIS Exporting
+### Exporting Water Use Data to NWIS SWUDS
 * [Site Specific Water Use Data System (SWUDS)]
 * [USGS Water Use Databases]
 * [VAHydro Drupal Entities]
+
+#### SWUDS Mapping in VAHydro
++ [Baseline Standards]
++ [Mapping]
 
 #### SWUDS Templates (irrelevant)
 + [Site]
@@ -41,10 +45,6 @@
 + [Population Served]
 + [Ancillary Data]
 + [Thermoelectric-Fuel]
-
-#### SWUDS Mapping in VAHydro
-+ [Baseline Standards]
-+ [Mapping]
 
 [Home]:https://github.com/mccartma/USGS_Consumptive_Use/wiki/Home
 [ECHOInterface.md]:https://github.com/mccartma/USGS_Consumptive_Use/wiki/Mark-Down-Documents:-ECHOInterface.R
