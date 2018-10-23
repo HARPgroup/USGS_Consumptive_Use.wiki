@@ -34,7 +34,7 @@ Facility HydroID | Admin ID | Facility Name | Type of Facility | State | County 
 ### Annual and monthly water-use data
 
 From Site HydroID | From Facility HydroID | To Unique HydroID | Water Quantity Code | Water Type Code | Water Use Category | Year | Annual Reporting Units| Annual Value| Monthly Reporting Units | Jan Value | Feb Value | Apr Value | May Value | Jun Value | Jul Value | Aug Value | Sep Value | Oct Value | Nov Value | Dec Value 
-|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 
 #### Example 
 
