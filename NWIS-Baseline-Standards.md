@@ -36,30 +36,30 @@ Hydroelectric Power| <ul><li>Site-specific, annual and monthly water use (water 
 Wastewater Treatment| <ul><li>Annual and monthly deliveries from wastewater treatment plants to other users. Specify category delivered to (i.e. industrial, thermoelectric, irrigation, etc.)</li></ul>
 
 Water Use Category| Tier 2 Goals |
-|:---:|:---:|
+|:---:|:---------------------------------------------------------------------------------------------------------------|
 Public Supply| <ul><li>Site-specific annual and monthly withdrawals (by intake, well, or well field) reported by water source, and by water type.</li><li>Quantity of water purchased between systems, and source(s) of purchased water.</li><li>Quantity of water sold between systems.</li><li> Reporting and/or verification of water deliveries for domestic, commercial, industrial, thermoelectric and other use.</li></ul>
-Industrial|
-Irrigation-Crop| 
-Irrigation-Golf Courses|
-Thermoelectric| 
-Self-Supplied Domestic*| 
-Livestock| 
-Mining| 
-Aquaculture| 
-Commercial| 
+Industrial|<ul><li>Site-specific (by intake and/or well) annual and monthly withdrawals reported by water source, by water type, and industry classification.</li><li>Deliveries from public supply to industrial facility, and deliveries from other sources, such as treated wastewater.</li></ul>
+Irrigation-Crop| <ul><li>Site-specific monthly withdrawals by well and/or diversion from surface-water feature, or delivery from reclaimed wastewater. </li><li>Monthly withdrawals reported by water source, water type, with associated acres irrigated and crop type, and method of irrigation system. </li></ul>
+Irrigation-Golf Courses|<ul><li>Consumptive use estimates, by course, reported by month or annual.</li><li>Acres irrigated by system type, by course.</li></ul>
+Thermoelectric| <ul><li>Site-specific annual and monthly consumptive use.</li></ul>
+Self-Supplied Domestic*| <ul><li>Studies of actual metered domestic withdrawals, monthly by source.</li><li>Improve estimates of self-supplied populations by utilizing property data and/or public water supply service areas, or other methods.</li></ul>
+Livestock| <ul><li>Site-specific annual and monthly withdrawals for all facilities reported by source of water, and by water type.</li><li>Site-specific animal counts and animal type.</li></ul>
+Mining| <ul><li>Site-specific annual and monthly withdrawals. Site-specific commodity identified.</li></ul>
+Aquaculture| <ul><li>Site-specific annual and monthly withdrawals.</li><li>Site-specific facility information (method, species cultured, etc.)</li></ul>
+Commercial|  <ul><li>Site-specific annual and monthly withdrawals for self-supplied establishments.</li></ul>
 Hydroelectric Power| 
 Wastewater Treatment| 
 
 Water Use Category| Tier 3 Goals |
-|:---:|:---:|
-Public Supply| <ul><li>Monthly withdrawals reported by system, water source, and water type.</li>
-Industrial|
-Irrigation-Crop| 
+|:---:|:---------------------------------------------------------------------------------------------------------|
+Public Supply| <ul><li>Interbasin transfers. System uses (internal and other non-revenue uses) and losses.</li><li>Improve estimates of populations served by site (for example, by surface-water intake, well or well field).</li><li>Use of reclaimed wastewater for public or landscape irrigation.</li></ul>
+Industrial|<ul><li>Site-specific consumptive use estimates.</li><li>Site-specific discharges to surface water, or land application.</li></ul>
+Irrigation-Crop| <ul><li>Consumptive use and conveyance loss estimates by aggregate area (sub-county, county, HUC8, or up to HUC12.</li><li>Site-specific return flows.</li></ul>
 Irrigation-Golf Courses|
 Thermoelectric| 
 Self-Supplied Domestic*| 
-Livestock| 
-Mining| 
+Livestock| <ul><li>Improved and verified coefficients for water use per head for animal type, confined or open-range, seasonal variability, and other variables. </li><li>Water withdrawals from sources supported by USDA programs to protect streams.</li></ul>
+Mining| <ul><li>Evaluation/reporting on water use by process (commodity processing, dewatering, dust suppression, etc.). </li><li>Reporting on return flows/discharge of water from dewatering.</li></ul>
 Aquaculture| 
 Commercial| 
 Hydroelectric Power| 
