@@ -27,15 +27,13 @@ Industrial| <ul><li>Annual withdrawals by facility, reported by water source, by
 Irrigation-Crop| <ul><li>Aggregate annual withdrawals reported by water source, by water type, acres irrigated, and method of irrigation.</li><li>Aggregate areas may be sub-county levels, but are feasible to summarize to county or HUC8.</li></ul>
 Irrigation-Golf Courses| <ul><li>Site-specific annual and monthly withdrawals reported by water source, by water type, and acres irrigated.</li><li>Groundwater withdrawals designated by aquifer.</li></ul>
 Thermoelectric| <ul><li>Site-specific, annual and monthly withdrawals, and net power generation reported by cooling-system type (once-through or recirculating), by water source and by water type, and the source of the information (plant, govt. agency, etc.).</li><li>Site-specific return flows.</li></ul>
-
-
-Self-Supplied Domestic*| 
-Livestock| 
-Mining| 
-Aquaculture| 
-Commercial| 
-Hydroelectric Power| 
-Wastewater Treatment| 
+Self-Supplied Domestic*| <ul><li>Self-supplied domestic populations, by HUC8 and county, and by water source.</li></ul>
+Livestock| <ul><li>Annual withdrawals for major facilities, reported by water source and by water type.</li></ul>
+Mining| <ul><li>Annual withdrawals reported by HUC-8 and county, by source of water, and by water type.</li></ul>
+Aquaculture| <ul><li>Annual withdrawals reported by HUC-8 and county, by source of water, and by water type.</li></ul>
+Commercial| <ul><li>Annual and monthly deliveries from public supply for commercial use.</li></ul>
+Hydroelectric Power| <ul><li>Site-specific, annual and monthly water use (water use to spin turbines) by water source and water type, and the source of the information (plant, govt. agency, etc.).</li></ul>
+Wastewater Treatment| <ul><li>Annual and monthly deliveries from wastewater treatment plants to other users. Specify category delivered to (i.e. industrial, thermoelectric, irrigation, etc.)</li></ul>
 
 Water Use Category| Tier 2 Goals |
 |:---:|:---:|
