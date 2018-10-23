@@ -35,5 +35,32 @@ Commercial|
 Hydroelectric Power| 
 Wastewater Treatment| 
 
+Water Use Category| Tier 2 Goals |
+|:---:|:---:|
+Public Supply| <ul><li>Monthly withdrawals reported by system, water source, and water type.</li>
+Industrial|
+Irrigation-Crop| 
+Irrigation-Golf Courses|
+Thermoelectric| 
+Self-Supplied Domestic*| 
+Livestock| 
+Mining| 
+Aquaculture| 
+Commercial| 
+Hydroelectric Power| 
+Wastewater Treatment| 
 
-
+Water Use Category| Tier 3 Goals |
+|:---:|:---:|
+Public Supply| <ul><li>Monthly withdrawals reported by system, water source, and water type.</li>
+Industrial|
+Irrigation-Crop| 
+Irrigation-Golf Courses|
+Thermoelectric| 
+Self-Supplied Domestic*| 
+Livestock| 
+Mining| 
+Aquaculture| 
+Commercial| 
+Hydroelectric Power| 
+Wastewater Treatment| 
