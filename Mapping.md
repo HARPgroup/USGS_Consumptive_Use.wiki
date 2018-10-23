@@ -26,7 +26,7 @@ Facility HydroID | Admin ID | Facility Name | Type of Facility | State | County 
 Facility HydroID | Admin ID | Facility Name | Type of Facility | State | County | HUC Code | Water Use Category | Permitting Agency | Type of Permit | 
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 67016  | 65980  | Tyson Farms, Inc. | Industrial | 51 | 001 | 02080111 | Industrial | VA087 | Allocation/Withdrawal | 
-(facility link) DH Feature: HydroID - Unique Feature ID (Facility ID) | (Fac-Org) DH AdminReg Feature: Dh adminreg feature ID (Admin ID) | (facility link) DH Feature: Feature Name | (facility link) DH Feature: ftype| 51 | (facility link) dH Feature: Link Facility to usafips (Locality)| Intersect with County FIPS | Intersect with HUC Boundaries | (facility link) DH Feature: ftype | VA087 | ??? |
+(facility link) DH Feature: HydroID - Unique Feature ID (Facility ID) | (Fac-Org) DH AdminReg Feature: Dh adminreg feature ID (Admin ID) | (facility link) DH Feature: Feature Name | (facility link) DH Feature: ftype| 51 | (facility link) dH Feature: Link Facility to usafips (Locality)| Intersect with HUC Boundaries | (facility link) DH Feature: ftype | VA087 | ??? |
 
 
 ***
