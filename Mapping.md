@@ -33,16 +33,16 @@ Facility HydroID | Admin ID | Facility Name | Type of Facility | State | County 
 
 ### Annual and monthly water-use data
 
-From Site HydroID | From Facility HydroID | To Unique HydroID | Water Quantity Code | Water Type Code | Water Use Category | Year | Monthly Reporting Units | Jan Value | Feb Value | Apr Value | May Value | Jun Value | Jul Value | Aug Value | Sep Value | Oct Value | Nov Value | Dec Value 
+From Site HydroID | From Facility HydroID | To Unique HydroID | Water Quantity Code | Water Type Code | Water Use Category | Year | Annual Reporting Units| Annual Value| Monthly Reporting Units | Jan Value | Feb Value | Apr Value | May Value | Jun Value | Jul Value | Aug Value | Sep Value | Oct Value | Nov Value | Dec Value 
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 
 #### Example 
 
 For a withdrawing file, the from unique site will be the source ID and the to ID will be the facility level ID. 
 
-From Site HydroID | From Facility HydroID | To Unique HydroID | Water Quantity Code | Water Type Code | Water Use Category | Year | Monthly Reporting Units | Jan Value | Feb Value | Apr Value | May Value | Jun Value | Jul Value | Aug Value | Sep Value | Oct Value | Nov Value | Dec Value 
-|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-15  | 67016 | 67016 | Withdrawal | Ground Water | Industrial | 2011 | Mgal/M | 10.2 | 8.66 | 9.79 | 8.47 | 9.35 | 12.2 | 11.17 | 9.44 | 10.06 | 9.32 | 8.42 | 8.91
-DH Feature: HydroID - Unique Feature ID (DEQ ID of Source)| (facility link) DH Feature: HydroID - Unique Feature ID (Facility ID)|(facility link) DH Feature: HydroID - Unique Feature ID (Facility ID)| Depends on View: Withdrawal/Discharge/Delivery | DH Feature: Bundle (Source Type)| (facility link) DH Feature: ftype | DH Timeseries: tstime (Date) | Mgal/m | DH TimeSeries: tsvalue (Million Gallon/Month) |DH TimeSeries: tsvalue (Million Gallon/Month) |DH TimeSeries: tsvalue (Million Gallon/Month) |DH TimeSeries: tsvalue (Million Gallon/Month) |DH TimeSeries: tsvalue (Million Gallon/Month) |DH TimeSeries: tsvalue (Million Gallon/Month) |DH TimeSeries: tsvalue (Million Gallon/Month) |DH TimeSeries: tsvalue (Million Gallon/Month) |DH TimeSeries: tsvalue (Million Gallon/Month) |DH TimeSeries: tsvalue (Million Gallon/Month) |DH TimeSeries: tsvalue (Million Gallon/Month) |DH TimeSeries: tsvalue (Million Gallon/Month) 
+From Site HydroID | From Facility HydroID | To Unique HydroID | Water Quantity Code | Water Type Code | Water Use Category | Year | Annual Reporting Units| Annual Value| Monthly Reporting Units | Jan Value | Feb Value | Apr Value | May Value | Jun Value | Jul Value | Aug Value | Sep Value | Oct Value | Nov Value | Dec Value 
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---|
+15  | 67016 | 67016 | Withdrawal | Ground Water | Industrial | 2011 | Mgal/Y| 115.99| Mgal/M | 10.2 | 8.66 | 9.79 | 8.47 | 9.35 | 12.2 | 11.17 | 9.44 | 10.06 | 9.32 | 8.42 | 8.91
+DH Feature: HydroID - Unique Feature ID (DEQ ID of Source)| (facility link) DH Feature: HydroID - Unique Feature ID (Facility ID)|(facility link) DH Feature: HydroID - Unique Feature ID (Facility ID)| Depends on View: Withdrawal/Discharge/Delivery | DH Feature: Bundle (Source Type)| (facility link) DH Feature: ftype | DH Timeseries: tstime (Date) | Mgal/Y|Sum of DH Timeseries: tsvalues |Mgal/m | DH TimeSeries: tsvalue (Million Gallon/Month) |DH TimeSeries: tsvalue (Million Gallon/Month) |DH TimeSeries: tsvalue (Million Gallon/Month) |DH TimeSeries: tsvalue (Million Gallon/Month) |DH TimeSeries: tsvalue (Million Gallon/Month) |DH TimeSeries: tsvalue (Million Gallon/Month) |DH TimeSeries: tsvalue (Million Gallon/Month) |DH TimeSeries: tsvalue (Million Gallon/Month) |DH TimeSeries: tsvalue (Million Gallon/Month) |DH TimeSeries: tsvalue (Million Gallon/Month) |DH TimeSeries: tsvalue (Million Gallon/Month) |DH TimeSeries: tsvalue (Million Gallon/Month) 
 
 
