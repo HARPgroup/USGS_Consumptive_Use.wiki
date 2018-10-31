@@ -3,8 +3,8 @@
 
 ### Information about water sources and return points
 
-Site HydroID | Facility HydroID | Admin ID | Site Type | Latitude | Longitude | Coordinate Datum | District Code | State FIPS Code | County FIPS | Country Code | Station Name | HUC Code Water Use Category | Primary Use | Aquifer
-|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+Site HydroID | Facility HydroID | Admin ID | Site Type | Latitude | Longitude | Coordinate Datum | District Code | State FIPS Code | County FIPS | Country Code | Station Name | HUC Code | Water Use Category | Primary Use | Aquifer
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 
 #### Example: Ground Water Withdrawal: Tyson Farms, Inc. Source #4
 Site HydroID | Facility HydroID | Admin ID | Site Type | Latitude | Longitude | Coordinate Datum | District Code | State FIPS Code | County FIPS | Country Code | Station Name | HUC Code Water Use Category | Primary Use | Aquifer
