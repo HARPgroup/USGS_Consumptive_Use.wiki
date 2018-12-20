@@ -2,6 +2,9 @@
 
 [Introduction][Home]
 
+### **Current Focus**
+* [Workflow (Dec 2018 thru Jan 2019)]
+
 ### **Scripts**
 #### Script Mark Down Documents
 * [ECHOInterface.md]
