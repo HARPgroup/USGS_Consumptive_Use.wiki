@@ -1,5 +1,5 @@
 ## Morgan
-* Finish Mocking up SWUDS export views
+* Finish Mocking up SWUDS export views in VAHydro (get them as close as you can)
 	* Facility
 	* Site
 	* Water Quantity
