@@ -1,5 +1,5 @@
 ## Morgan
-* Finish Mocking up SWUDS export view
+* Finish Mocking up SWUDS export views
 	* Facility
 	* Site
 	* Water Quantity
@@ -14,6 +14,6 @@
 	3. dmr_mon_mgm: generate and save monthly MGM values for each month (days *  MGD)
 	4. dmr_ann_mgy: generate and save annual MGY = sum(MGM)
 	5. dmr_ann_mgd: generate and save annual MGD = MGY / 365
-2. 
-3.
+2. Run Morgan's importing script for d.bet (to update existing)
+	* Confirm data is getting stored proper;y
 4. Run Morgan's importing script for d.dh
