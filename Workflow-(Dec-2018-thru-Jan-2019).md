@@ -8,10 +8,10 @@
 ## Rob + Joey
 1. vpdes workflow in druapl php
 	1. **dmr_period_mgd**: given variable time period with mean MGD over period
-	2. dmr_mon_mgd: generate and save corresponding monthly MGD values for each month 
-	3. dmr_mon_mgm: generate and save monthly MGM values for each month (days *  MGD)
-	4. dmr_ann_mgy: generate and save annual MGY = sum(MGM)
-	5. dmr_ann_mgd: generate and save annual MGD = MGY / 365
+	2. **dmr_mon_mgd**: generate and save corresponding monthly MGD values for each month 
+	3. **dmr_mon_mgm**: generate and save monthly MGM values for each month (days *  MGD)
+	4. **dmr_ann_mgy**: generate and save annual MGY = sum(MGM)
+	5. **dmr_ann_mgd**: generate and save annual MGD = MGY / 365
 2. Run Morgan's importing script for d.bet (to update existing)
 3. QA Import on d.bet to confirm data is getting stored properly for all variables above
 4. Run Morgan's importing script for d.dh
