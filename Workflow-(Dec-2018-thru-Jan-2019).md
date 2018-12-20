@@ -12,6 +12,8 @@ Process developed for ensuring data integrity, and facilitating SWUDS export of 
 	* **dmr_wk_mgd**
 2. Define any new variables 
 	* **dmr_period_mgd**
+	* **dmr_mon_mgm**
+	* **dmr_ann_mgy**
 3. vpdes workflow in druapl php _(these will be auto-set when Morgan's code runs)_
 	1. **dmr_period_mgd**: given variable time period with mean MGD over period
 	2. **dmr_mon_mgd**: generate and save corresponding monthly MGD values for each month 
