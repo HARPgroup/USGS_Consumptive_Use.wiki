@@ -17,6 +17,7 @@
 	3. **dmr_mon_mgm**: generate and save monthly MGM values for each month (days *  MGD)
 	4. **dmr_ann_mgy**: generate and save annual MGY = sum(MGM)
 	5. **dmr_ann_mgd**: generate and save annual MGD = MGY / 365
-4. Run Morgan's importing script for d.bet (to update existing)
-5. QA Import on d.bet to confirm data is getting stored properly for all variables above
-6. Run Morgan's importing script for d.dh
+4. Update Morgan's code to utilize the variable **dmr_period_mgd** 
+5. Run Morgan's importing script for d.bet (to update existing)
+6. QA Import on d.bet to confirm data is getting stored properly for all variables above
+7. Run Morgan's importing script for d.dh
