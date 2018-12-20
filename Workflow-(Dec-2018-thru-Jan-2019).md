@@ -27,7 +27,7 @@ Process developed for ensuring data integrity, and facilitating SWUDS export of 
 8. Run Morgan's importing script for d.dh and QA data import
 9. Migrate SWUDS Views to d.dh and generate final SWUDS exports
 
-|1. |**dmr_period_mgd**|
+| ||
 |:---:|:---:|
 |1. |**dmr_period_mgd**|
 |2. |**dmr_period_mgd**|
