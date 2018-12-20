@@ -6,6 +6,7 @@
 
 
 ## Rob + Joey
+Process developed for ensuring data integrity, and facilitating SWUDS export of monthly and annual values regardless of the frequency of reported values. 
 1. Remove any unused variables from vocab **epa_echo**
 	* **dmr_day_mgd**
 	* **dmr_wk_mgd**
