@@ -26,3 +26,6 @@ Process developed for ensuring data integrity, and facilitating SWUDS export of 
 7. Update and finalize SWUDS export views to utilize the variables above
 8. Run Morgan's importing script for d.dh and QA data import
 9. Migrate SWUDS Views to d.dh and generate final SWUDS exports
+
+Facility HydroID | Admin ID | Facility Name | Type of Facility | State | County | HUC Code | Water Use Category | Permitting Agency | Type of Permit | Permit Number 
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
