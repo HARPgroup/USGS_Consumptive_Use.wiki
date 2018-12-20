@@ -6,7 +6,7 @@
 
 
 ## Rob + Joey
-1. Remove any unused variables from vocal **epa_echo**
+1. Remove any unused variables from vocab **epa_echo**
 	* **dmr_day_mgd**
 	* **dmr_wk_mgd**
 2. Define any new variables 
