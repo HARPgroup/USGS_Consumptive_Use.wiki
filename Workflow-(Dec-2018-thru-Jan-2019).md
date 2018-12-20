@@ -2,7 +2,7 @@
 * Finish Mocking up SWUDS export views in VAHydro _(get them as close as you can)_
 	* **Facility**
 	* **Site**
-	* **Water Quantity**
+	* **Water Quantity:** http://deq2.bse.vt.edu/d.bet/NWIS_monthly_discharges
 
 
 ## Rob + Joey
