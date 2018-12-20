@@ -29,4 +29,4 @@ Process developed for ensuring data integrity, and facilitating SWUDS export of 
 
 Facility HydroID | Admin ID 
 |:---:|:---:|
-|:---:|:---:|
+|1. |**dmr_period_mgd**|
