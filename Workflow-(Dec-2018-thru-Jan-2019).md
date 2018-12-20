@@ -1,12 +1,12 @@
 ## Morgan
-* Finish Mocking up SWUDS export views in VAHydro (get them as close as you can)
+* Finish Mocking up SWUDS export views in VAHydro _(get them as close as you can)_
 	* Facility
 	* Site
 	* Water Quantity
 
 
 ## Rob + Joey
-1. vpdes workflow in druapl php (these will be auto-set when Morgans code runs)
+1. vpdes workflow in druapl php _(these will be auto-set when Morgan's code runs)_
 	1. **dmr_period_mgd**: given variable time period with mean MGD over period
 	2. **dmr_mon_mgd**: generate and save corresponding monthly MGD values for each month 
 	3. **dmr_mon_mgm**: generate and save monthly MGM values for each month (days *  MGD)
