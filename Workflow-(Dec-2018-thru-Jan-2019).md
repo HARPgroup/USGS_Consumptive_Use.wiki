@@ -15,5 +15,5 @@
 	4. dmr_ann_mgy: generate and save annual MGY = sum(MGM)
 	5. dmr_ann_mgd: generate and save annual MGD = MGY / 365
 2. Run Morgan's importing script for d.bet (to update existing)
-	* Confirm data is getting stored properly for all variables above
+3. QA Import on d.bet to confirm data is getting stored properly for all variables above
 4. Run Morgan's importing script for d.dh
