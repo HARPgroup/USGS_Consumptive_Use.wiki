@@ -1,7 +1,7 @@
 ## Morgan
 * Finish Mocking up SWUDS export views in VAHydro _(get them as close as you can)_
-	* **Facility**
-	* **Site**
+	* **Facility:** http://deq2.bse.vt.edu/d.bet/NWIS_ECHO_Facilties
+	* **Site:** http://deq2.bse.vt.edu/d.bet/NWIS_ECHO_Outfalls
 	* **Water Quantity:** http://deq2.bse.vt.edu/d.bet/NWIS_monthly_discharges
 
 
