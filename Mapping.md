@@ -10,25 +10,14 @@ The tables below include the mapping used in VAHydro to obtain the required expo
 
 Agency Code | Site Number | Station Name | Facility Number | Admin Number | Site Type Code | Latitude | Longitude | Coordinate Accuracy | Coordinate Datum | Coordinate Method | District Code | State FIPS Code | County FIPS Code | Country Code | Hydrologic Unit Code | National Water Use Code | Primary Use of Site | Time Zone Code | Daylight Savings Time Flag
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-Global: Custom Text | DH Feature: HydroID - Unique Feature ID (When Base View is DH Feature) | DH Feature: Feature Name | (Bridge to dH Feature via dh_link_facility_mps) DH Feature: HydroID - Unique Feature ID | (Bridge to dH AdminReg Feature via dh_link_admin_fa_or with established facility link) DH AdminReg Feature: Dh adminreg feature ID | DH Feature: Bundle | Field: Geometry (Latitude Only) | Field: Geometry (Longitude Only) | Global: Custom Text (U for Unknown) | Global: Custom Text (WGS84)| Global: Custom Text (U for Unknown) | Overlay? | Will be same as district code |(Bridge to dH Feature via dh_link_facility_mps) dH Feature: Link Facility to usafips*** we will need to overlay for discharging sites however | Global: Custom Text (US) | Intersect with HUC Layer- HUC 8 at least. HUC 12 preferred | (Bridge to dH Feature via dh_link_facility_mps) DH Feature: ftype | Global: Custom Text (W for withdrawal )| Global: Custom Text (EST) | Global: Custom Text (Y)
-
-
-
+Global: Custom Text | DH Feature: HydroID - Unique Feature ID (When Base View is DH Feature) | DH Feature: Feature Name | (Bridge to dH Feature via dh_link_facility_mps) DH Feature: HydroID - Unique Feature ID | (Bridge to dH AdminReg Feature via dh_link_admin_fa_or with established facility link) DH AdminReg Feature: Dh adminreg feature ID | DH Feature: Bundle | Field: Geometry (Latitude Only) | Field: Geometry (Longitude Only) | Global: Custom Text (U for Unknown) | Global: Custom Text (WGS84)| Global: Custom Text (U for Unknown) | Overlay? | Will be same as district code |(Bridge to dH Feature via dh_link_facility_mps) dH Feature: Link Facility to usafips*** we will need to overlay for discharging sites however | Global: Custom Text (US) | Intersect with HUC Layer- HUC 8 at least. HUC 12 preferred | (Bridge to dH Feature via dh_link_facility_mps) DH Feature: ftype | Global: Custom Text (W for withdrawal or V for withdrawal/return)| Global: Custom Text (EST) | Global: Custom Text (Y)
 
 ***
 
-### Information about water systems and facilities
+### Facility File 
 
-Facility HydroID | Admin ID | Facility Name | Type of Facility | State | County | HUC Code | Water Use Category | Permitting Agency | Type of Permit | Permit Number 
+Facility Number | Admin ID | Facility Name | Type of Facility | State | County | HUC Code | Water Use Category | Permitting Agency | Type of Permit | Permit Number 
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-
-
-#### Example: Tyson Farms, Inc.
-
-Facility HydroID | Admin ID | Facility Name | Type of Facility | State | County | HUC Code | Water Use Category | Permitting Agency | Type of Permit | 
-|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-67016  | 65980  | Tyson Farms, Inc. | Industrial | 51 | 001 | 02080111 | Industrial | VA087 | Allocation/Withdrawal | 
-(facility link) DH Feature: HydroID - Unique Feature ID (Facility ID) | (Fac-Org) DH AdminReg Feature: Dh adminreg feature ID (Admin ID) | (facility link) DH Feature: Feature Name | (facility link) DH Feature: ftype| 51 | (facility link) dH Feature: Link Facility to usafips (Locality)| Intersect with HUC Boundaries | (facility link) DH Feature: ftype | VA087 | ??? |
 
 
 ***
