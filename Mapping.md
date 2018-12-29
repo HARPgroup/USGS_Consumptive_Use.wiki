@@ -1,12 +1,13 @@
-https://docs.google.com/spreadsheets/d/17Y5LIiWG7udu9PFrVuGOKUJq1apJs4OtgO_RpAkXqok/edit?usp=sharing
 
 ## Required Files to Map Data in SWUDS
+
++ [Examples from Katherine Paybins](https://docs.google.com/spreadsheets/d/17Y5LIiWG7udu9PFrVuGOKUJq1apJs4OtgO_RpAkXqok/edit?usp=sharing)
 
 ### Site File 
 
 Agency Code | Site Number | Station Name | Facility Number | Admin Number | Site Type Code | Latitude | Longitude | Coordinate Accuracy | Coordinate Datum | Coordinate Method | District Code | State FIPS Code | County FIPS Code | Country Code | Hydrologic Unit Code | National Water Use Code | Primary Use of Site | Time Zone Code | Daylight Savings Time Flag
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-Global: Custom Text | DH Feature: HydroID - Unique Feature ID (When Base View is DH Feature) | DH Feature: Feature Name | (Bridge to dH Feature via dh_link_facility_mps) DH Feature: HydroID - Unique Feature ID | (Bridge to dH AdminReg Feature via dh_link_admin_fa_or with established facility link) DH AdminReg Feature: Dh adminreg feature ID| DH Feature: Bundle | Field: Geometry (Latitude Only) | Field: Geometry (Longitude Only) | Global: Custom Text (U for Unknown) | Global: Custom Text (WGS84)| Global: Custom Text (U for Unknown) | (Bridge to dH Feature via dh_link_facility_mps) dH Feature: Link Facility to usafips*** we will need to overlay for discharging sites however | Global: Custom Text (US) | 
+Global: Custom Text | DH Feature: HydroID - Unique Feature ID (When Base View is DH Feature) | DH Feature: Feature Name | (Bridge to dH Feature via dh_link_facility_mps) DH Feature: HydroID - Unique Feature ID | (Bridge to dH AdminReg Feature via dh_link_admin_fa_or with established facility link) DH AdminReg Feature: Dh adminreg feature ID | DH Feature: Bundle | Field: Geometry (Latitude Only) | Field: Geometry (Longitude Only) | Global: Custom Text (U for Unknown) | Global: Custom Text (WGS84)| Global: Custom Text (U for Unknown) | Overlay? | Will be same as district code |(Bridge to dH Feature via dh_link_facility_mps) dH Feature: Link Facility to usafips*** we will need to overlay for discharging sites however | Global: Custom Text (US) | Intersect with HUC Layer- HUC 8 at least. HUC 12 preferred | (Bridge to dH Feature via dh_link_facility_mps) DH Feature: ftype | Global: Custom Text 
 
 
 
