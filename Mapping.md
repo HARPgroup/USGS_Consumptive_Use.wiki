@@ -2,15 +2,15 @@ https://docs.google.com/spreadsheets/d/17Y5LIiWG7udu9PFrVuGOKUJq1apJs4OtgO_RpAkX
 
 ## Required Files to Map Data in SWUDS
 
-### Information about water sources and return points
+### Site File 
 
-Site HydroID | Facility HydroID | Admin ID | Site Type | Latitude | Longitude | Coordinate Datum | District Code | State FIPS Code | County FIPS | Country Code | Station Name | HUC Code | Water Use Category | Primary Use | Aquifer
-|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+Agency Code | Site Number | Station Name | Facility Number | Admin Number | Site Type Code | Latitude | Longitude | Coordinate Accuracy | Coordinate Datum | Coordinate Method | District Code | State FIPS Code | County FIPS Code | Country Code | Hydrologic Unit Code | National Water Use Code | Primary Use of Site | Time Zone Code | Daylight Savings Time Flag
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 
 #### Example: Ground Water Withdrawal: Tyson Farms, Inc. Source #4
-Site HydroID | Facility HydroID | Admin ID | Site Type | Latitude | Longitude | Coordinate Datum | District Code | State FIPS Code | County FIPS | Country Code | Station Name | HUC Code | Water Use Category | Primary Use | Aquifer
-|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-15 | 67016  | 65980  | Well | 37.88931 | -75.56275 | WGS84 | 51 | 51 | 001 | US | #4| 02080111 | Industrial | Withdrawal | ???
+Agency Code | Site Number | Station Name | Facility Number | Admin Number | Site Type Code | Latitude | Longitude | Coordinate Accuracy | Coordinate Datum | Coordinate Method | District Code | State FIPS Code | County FIPS Code | Country Code | Hydrologic Unit Code | National Water Use Code | Primary Use of Site | Time Zone Code | Daylight Savings Time Flag
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+VA087 | 15  | 65980  | Well | 37.88931 | -75.56275 | WGS84 | 51 | 51 | 001 | US | #4| 02080111 | Industrial | Withdrawal | ???
 DH Feature: HydroID - Unique Feature ID (DEQ ID of Source)| (facility link) DH Feature: HydroID - Unique Feature ID (Facility ID)|(Fac-Org) DH AdminReg Feature: Dh adminreg feature ID (Admin ID)|(facility link) DH Feature: ftype | Field: Geometry (Latitude) | Field: Geometry (Longitude) | WGS84 | 51 | 51 | Intersect with County FIPS | US | DH Feature: Feature Name (Source Name)| Intersect with HUC Boundaries | (facility link) DH Feature: ftype | If source type is well or surface water intake, then primary Use is Withdrawal| Intersect with Aquifers
 
 
