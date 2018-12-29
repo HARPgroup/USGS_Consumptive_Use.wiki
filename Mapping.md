@@ -6,12 +6,9 @@ https://docs.google.com/spreadsheets/d/17Y5LIiWG7udu9PFrVuGOKUJq1apJs4OtgO_RpAkX
 
 Agency Code | Site Number | Station Name | Facility Number | Admin Number | Site Type Code | Latitude | Longitude | Coordinate Accuracy | Coordinate Datum | Coordinate Method | District Code | State FIPS Code | County FIPS Code | Country Code | Hydrologic Unit Code | National Water Use Code | Primary Use of Site | Time Zone Code | Daylight Savings Time Flag
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+Global: Custom Text | DH Feature: HydroID - Unique Feature ID (When Base View is DH Feature) | DH Feature: Feature Name | (Bridge to dH Feature via dh_link_facility_mps) DH Feature: HydroID - Unique Feature ID | (Bridge to dH AdminReg Feature via dh_link_admin_fa_or with established facility link) DH AdminReg Feature: Dh adminreg feature ID| DH Feature: Bundle | Field: Geometry (Latitude Only) | Field: Geometry (Longitude Only) | Global: Custom Text (U for Unknown) | Global: Custom Text (WGS84)| Global: Custom Text (U for Unknown) | (Bridge to dH Feature via dh_link_facility_mps) dH Feature: Link Facility to usafips*** we will need to overlay for discharging sites however | Global: Custom Text (US) | 
 
-#### Example: Ground Water Withdrawal: Tyson Farms, Inc. Source #4
-Agency Code | Site Number | Station Name | Facility Number | Admin Number | Site Type Code | Latitude | Longitude | Coordinate Accuracy | Coordinate Datum | Coordinate Method | District Code | State FIPS Code | County FIPS Code | Country Code | Hydrologic Unit Code | National Water Use Code | Primary Use of Site | Time Zone Code | Daylight Savings Time Flag
-|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-VA087 | 15  | 65980  | Well | 37.88931 | -75.56275 | WGS84 | 51 | 51 | 001 | US | #4| 02080111 | Industrial | Withdrawal | ???
-DH Feature: HydroID - Unique Feature ID (DEQ ID of Source)| (facility link) DH Feature: HydroID - Unique Feature ID (Facility ID)|(Fac-Org) DH AdminReg Feature: Dh adminreg feature ID (Admin ID)|(facility link) DH Feature: ftype | Field: Geometry (Latitude) | Field: Geometry (Longitude) | WGS84 | 51 | 51 | Intersect with County FIPS | US | DH Feature: Feature Name (Source Name)| Intersect with HUC Boundaries | (facility link) DH Feature: ftype | If source type is well or surface water intake, then primary Use is Withdrawal| Intersect with Aquifers
+
 
 
 ***
