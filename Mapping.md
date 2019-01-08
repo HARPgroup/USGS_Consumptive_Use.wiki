@@ -39,8 +39,13 @@ DH Feature: HydroID ((A bridge to the dH Feature entity that is referenced via d
 
 ***
 
-### Annual and monthly water-use data
+### Annual and Monthly Water-Use Data
+
+#### Withdrawals
 
 From Site HydroID | From Facility HydroID | To Unique HydroID | Water Quantity Code | Water Type Code | Water Use Category | Year | Annual Reporting Units| Annual Value| Monthly Reporting Units | Jan Value | Feb Value | Apr Value | May Value | Jun Value | Jul Value | Aug Value | Sep Value | Oct Value | Nov Value | Dec Value 
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 
+#### Discharges
+From Site HydroID | From Facility HydroID | To Unique HydroID | Water Quantity Code | Water Type Code | Water Use Category | Year | Annual Reporting Units| Annual Value| Monthly Reporting Units | Jan Value | Feb Value | Apr Value | May Value | Jun Value | Jul Value | Aug Value | Sep Value | Oct Value | Nov Value | Dec Value 
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
