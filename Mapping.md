@@ -29,7 +29,7 @@ VA087 | 443820 | FROM VA0000248 | 441049 | 439589 | outfall | 37.193611110988 | 
 Facility Number | Admin ID | Facility Name | Type of Facility | State | County | HUC Code | Permitting Agency | Type of Permit
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 DH Feature: HydroID (A bridge to the dH Feature entity that is referenced via dh_link_facility_mps) | DH Adminreg Feature: Dh adminreg feature ID (A bridge to the dH AdminReg Feature entity that is referenced via dh_link_admin_fa_or with relationship to facility link) | DH Feature: Feature Name (A bridge to the dH Feature entity that is referenced via dh_link_facility_mps) | DH Feature: ftype (A bridge to the dH Feature entity that is referenced via dh_link_facility_mps) | overlay? | dH Feature: Link Facility to usafips (A bridge to the dH Feature entity that is referenced via dh_link_facility_mps) | Overlay? | Global: Custom text (VA087) | 
-72023 | 439972 | NORTH ANNA NUCLEAR POWER PLANT |  nuclearpower | VA | Louisa | | VA087 | 
+72023 | 163209 | NORTH ANNA NUCLEAR POWER PLANT |  nuclearpower | VA | Louisa | | VA087 | 
 
 
 #### Discharging Facilities (DH Feature Base View)
