@@ -1,7 +1,7 @@
 
 ## Required Files to Include in NWIS SWUDS Export
 
-The tables below include the mapping used in VAHydro to obtain the required export information. The North Anna Nuclear Power 
+The tables below include the mapping used in VAHydro to obtain the required export information. 
 
 ### Google Doc Examples
 + [Examples from Katherine Paybins](https://docs.google.com/spreadsheets/d/17Y5LIiWG7udu9PFrVuGOKUJq1apJs4OtgO_RpAkXqok/edit?usp=sharing)
