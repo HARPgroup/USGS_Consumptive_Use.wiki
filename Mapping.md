@@ -37,7 +37,7 @@ DH Feature: HydroID (A bridge to the dH Feature entity that is referenced via dh
 Facility Number | Admin ID | Facility Name | Type of Facility | State | County | HUC Code | Permitting Agency | Type of Permit
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 DH Feature: HydroID ((A bridge to the dH Feature entity that is referenced via dh_link_facility_mps (Through dH Timeseries LEFT OUTER JOIN to dh_feature))  | DH Adminreg Feature: Dh adminreg feature ID (A bridge to the dH AdminReg Feature entity that is referenced via dh_link_admin_location (Relationship with facility)) | DH Feature: Feature Name (A bridge to the dH Feature entity that is referenced via dh_link_facility_mps (Through dH Timeseries LEFT OUTER JOIN to dh_feature)) | DH Feature: ftype (A bridge to the dH Feature entity that is referenced via dh_link_facility_mps (Through dH Timeseries LEFT OUTER JOIN to dh_feature) ) | overlay? | overlay? | Overlay? | Global: Custom text (VA087) | DH Adminreg Feature: ftype (A bridge to the dH AdminReg Feature entity that is referenced via dh_link_admin_location (through Through dH Timeseries LEFT OUTER JOIN to dh_feature))
-
+441049 | 439589 | US ARMY - RADFORD ARMY AMMUNITION PLANT | industrial | VA | | | VA087 | National Pollutant Discharge Elimination System (NPDES) Permit
 
 
 ***
