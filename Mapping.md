@@ -47,7 +47,7 @@ DH Feature: HydroID ((A bridge to the dH Feature entity that is referenced via d
 #### Withdrawals
 
 From Agency Code | From Site Number | To Agency Code | To Site Number | Year | Data Source Code | Water Quantity Code | Water Type Code | Method Code | Accuracy Code | Data Aging Code| National Water Use Code| Preferred Flag|  Annual Value | Annual Reporting Unit Name | Monthly Reporting Unit Name | Water Quantity Comment | Jan Value | Feb Value | Apr Value | May Value | Jun Value | Jul Value | Aug Value | Sep Value | Oct Value | Nov Value | Dec Value 
-|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 
 #### Discharges
 
