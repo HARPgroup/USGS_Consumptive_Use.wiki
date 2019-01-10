@@ -48,6 +48,7 @@ DH Feature: HydroID ((A bridge to the dH Feature entity that is referenced via d
 
 From Agency Code | From Site Number | To Agency Code | To Site Number | Year | Data Source Code | Water Quantity Code | Water Type Code | Method Code | Accuracy Code | Data Aging Code| National Water Use Code| Preferred Flag|  Annual Value | Annual Reporting Unit Name | Monthly Reporting Unit Name | Water Quantity Comment | Jan Value | Feb Value | Apr Value | May Value | Jun Value | Jul Value | Aug Value | Sep Value | Oct Value | Nov Value | Dec Value 
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+Global: Custom Text (VA087) | DH Feature: HydroID | Global: Custom Text (VA087) | DH Feature: HydroID (A bridge to the dH Feature entity that is referenced via dh_link_facility_mps) | | Global: Custom Text (VA087) | DH Feature: Bundle | Global: Custom Text (UNKN) | Global: Custom Text (N) | Global: Custom Text (W) | DH Feature: ftype (A bridge to the dH Feature entity that is referenced via dh_link_facility_mps) | Global: Custom Text (Y) | | Global: Custom Text (MGal/yr) | Global: Custom Text (MGal/Month) | | | | | | | | | | | | | |
 
 #### Discharges
 
