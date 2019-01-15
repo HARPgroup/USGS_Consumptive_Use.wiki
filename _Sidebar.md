@@ -5,6 +5,10 @@
 ### **Current Focus**
 * [Workflow (Dec 2018 thru Jan 2019)](https://github.com/mccartma/USGS_Consumptive_Use/wiki/Workflow-(Dec-2018-thru-Jan-2019))
 
+
+***
+
+
 ### **Scripts**
 #### Script Mark Down Documents
 * [ECHOInterface.md]
@@ -14,6 +18,10 @@
 * [ECHOInterface.R]
 * [ECHOvsVPDES.R]
 * [ECHO_Timeseries.R]
+
+
+***
+
 
 ### **Data Sources**
 #### ECHO to VAHydro Importing
@@ -28,6 +36,10 @@
 #### Quality Assurance and Control
 * [Flagging Mechanisms: VPDES Database]
 * [Flagging Mechanisms: VWUDS Database]
+
+
+***
+
 
 ### Exporting Water Use Data to NWIS SWUDS
 * [Site Specific Water Use Data System (SWUDS)]
