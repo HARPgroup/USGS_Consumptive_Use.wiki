@@ -9,15 +9,15 @@
 ***
 ### **Data Sources**
 #### Discharges
-**Source:** [Enforcement and Compliance History Online](https://echo.epa.gov/)
+**Source:** [Enforcement and Compliance History Online](https://echo.epa.gov/) (ECHO)
 **Permitting Source:** Virginia Department of Environmental Quality - [Virginia Pollutant Discharge Elimination System Permit Program](https://www.deq.virginia.gov/Programs/Water/PermittingCompliance/PollutionDischargeElimination.aspx)
 
 #### Withdrawals
-##### Source: Virginia Department of Environmental Quality
-##### Permitting Source: Virginia Department of Environmental Quality - [Office of Water Supply](https://www.deq.virginia.gov/Programs/Water/WaterSupplyWaterQuantity.aspx)
+**Source:** Virginia Department of Environmental Quality
+**Permitting Source:** Virginia Department of Environmental Quality - [Office of Water Supply](https://www.deq.virginia.gov/Programs/Water/WaterSupplyWaterQuantity.aspx)
 * [Manual Correction of Suspicious VWUDS Source Coordinates]
 
-#### Quality Assurance and Control
+#### Quality Assurance and Control (QA/QC)
 * [Flagging Mechanisms: VPDES Database]
 * [Flagging Mechanisms: VWUDS Database]
 
