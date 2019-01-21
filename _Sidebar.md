@@ -7,12 +7,36 @@
 
 
 ***
+### **Data Sources**
+#### Discharges
+###### Source: [Enforcement and Compliance History Online](https://echo.epa.gov/)
+###### Permitting Source: Virginia Department of Environmental Quality - [Virginia Pollutant Discharge Elimination System Permit Program](https://www.deq.virginia.gov/Programs/Water/PermittingCompliance/PollutionDischargeElimination.aspx)
+
+#### Withdrawals
+##### Source: Virginia Department of Environmental Quality
+##### Permitting Source: Virginia Department of Environmental Quality - [Office of Water Supply](https://www.deq.virginia.gov/Programs/Water/WaterSupplyWaterQuantity.aspx)
+* [Manual Correction of Suspicious VWUDS Source Coordinates]
+
+#### Quality Assurance and Control
+* [Flagging Mechanisms: VPDES Database]
+* [Flagging Mechanisms: VWUDS Database]
 
 
 ### **Scripts**
 #### Script Mark Down Documents
 * [ECHOInterface.md]
 * [ECHO_Timeseries.md]
+* [ECHO_QAQC.md]
+* [VWUDS_QAQC.md]
+* [VA_Statewide_Consumptive_Use.md]
+* [VA_HUC6_Consumptive_Use.md]
+* [VA_HUC8_Consumptive_Use.md]
+* [VA_HUC10_Consumptive_Use.md]
+* [VA_HUC12_Consumptive_Use.md]
+* [VA_County_Consumptive_Use.md]
+* [ECHO_VAHydro_Import.md]
+* [Mann_Kendall.md]
+
 
 #### Data Dictionaries
 * [ECHOInterface.R]
@@ -23,19 +47,11 @@
 ***
 
 
-### **Data Sources**
+
 #### ECHO to VAHydro Importing
 * [Mapping Structure]
 * [Mapping Diagrams]
 
-#### ECHO Data Summary
-
-#### VWUDS Data Summary
-* [Manual Correction of Suspicious VWUDS Source Coordinates]
-
-#### Quality Assurance and Control
-* [Flagging Mechanisms: VPDES Database]
-* [Flagging Mechanisms: VWUDS Database]
 
 
 ***
