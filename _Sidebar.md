@@ -9,8 +9,8 @@
 ***
 ### **Data Sources**
 #### Discharges
-###### Source: [Enforcement and Compliance History Online](https://echo.epa.gov/)
-###### Permitting Source: Virginia Department of Environmental Quality - [Virginia Pollutant Discharge Elimination System Permit Program](https://www.deq.virginia.gov/Programs/Water/PermittingCompliance/PollutionDischargeElimination.aspx)
+**Source:** [Enforcement and Compliance History Online](https://echo.epa.gov/)
+**Permitting Source:** Virginia Department of Environmental Quality - [Virginia Pollutant Discharge Elimination System Permit Program](https://www.deq.virginia.gov/Programs/Water/PermittingCompliance/PollutionDischargeElimination.aspx)
 
 #### Withdrawals
 ##### Source: Virginia Department of Environmental Quality
