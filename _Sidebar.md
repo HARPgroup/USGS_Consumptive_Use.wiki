@@ -19,9 +19,13 @@
 #### Quality Assurance and Control (QA/QC)
 * [Flagging Mechanisms: VPDES Database]
 * [Flagging Mechanisms: VWUDS Database]
+* [ECHO QAQC Script]
+* [VWUDS QAQC Script]
 
 #### Matched Facilities
 * [VPDES-VWUDS Matches]
+* [Matching Script]
+
 
 ***
 
@@ -29,8 +33,6 @@
 #### Code
 * [ECHOInterface.md]
 * [ECHO_Timeseries.md]
-* [ECHO_QAQC.md]
-* [VWUDS_QAQC.md]
 * [VA_Statewide_Consumptive_Use.md]
 * [VA_HUC6_Consumptive_Use.md]
 * [VA_HUC8_Consumptive_Use.md]
