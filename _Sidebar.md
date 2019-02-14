@@ -26,7 +26,7 @@
 ***
 
 ### **Scripts**
-#### Script Mark Down Documents
+#### Code
 * [ECHOInterface.md]
 * [ECHO_Timeseries.md]
 * [ECHO_QAQC.md]
