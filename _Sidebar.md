@@ -33,14 +33,14 @@
 #### Code
 * [ECHOInterface.md]
 * [ECHO_Timeseries.md]
-* [VA_Statewide_Consumptive_Use.md]
-* [VA_HUC6_Consumptive_Use.md]
-* [VA_HUC8_Consumptive_Use.md]
-* [VA_HUC10_Consumptive_Use.md]
-* [VA_HUC12_Consumptive_Use.md]
-* [VA_County_Consumptive_Use.md]
-* [ECHO_VAHydro_Import.md]
-* [Mann_Kendall.md]
+* [VA_Statewide_Consumptive_Use]
+* [VA_HUC6_Consumptive_Use]
+* [VA_HUC8_Consumptive_Use]
+* [VA_HUC10_Consumptive_Use]
+* [VA_HUC12_Consumptive_Use]
+* [VA_County_Consumptive_Use]
+* [ECHO_VAHydro_Import]
+* [Mann_Kendall]
 
 #### Data Dictionaries
 * [ECHOInterface.R]
