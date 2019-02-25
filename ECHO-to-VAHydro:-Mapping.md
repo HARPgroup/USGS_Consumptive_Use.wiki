@@ -1,16 +1,27 @@
 [MAPPING DIAGRAMS FOR REFERENCE](https://github.com/connorb5/USGS_Consumptive_Use/wiki/ECHO----VAHydro-Mapping)
 
+## ECHO Facility Search:
+"Facility.ID"|"CWPName"|"CWPStreet"|"CWPCity"|"CWPState"|"CWPCounty"|"FacDerivedHuc"|"FacFIPSCode"|"CWPSICCodes"|"CWPNAICSCodes"|"FacLat"|"FacLong"|"CWPTotalDesignFlowNmbr"|"CWPActualAverageFlowNmbr"|"CWPFacilityTypeIndicator"|"CWPPermitStatusDesc"|"IssuingAgency"|"CWPPermitTypeDesc"|"CWPEffectiveDate"|"CWPExpirationDate"|"CWPStatus"|"CWPE90Cnt"|"CWPInspectionCount"|"CWPDateLastInspection"|"CWPCsoFlag"|"CWPCsoOutfalls"|"CWPStateWaterBodyCode"|"CWPStateWaterBodyName"|"RadGnisName"|"RadReachcode"|"AttainsStateCauses"|
+--- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | 
+1|2|3|4|5|10|14|15|21|22|23|24|25|26|27|60|61|63|65|67|84|91|95|97|204|205|206|207|209|210|224
+
 ## 1. Import Permits:
 ### dH Adminreg Feature Mapping:
 bundle | admincode | description | name | ftype | fstatus | startdate | enddate | permit_id | dh_link_admin_reg_issuer
 --- | --- | --- | --- | --- | --- | --- | --- | --- | --- 
-permit | VA0002585 | National Pollutant Discharge Elimination System (NPDES) Permit | FCWA - LORTON WATER TREATMENT PLANT | npdes | active | 6/28/2012 | 6/27/2017 | VA0002585 | epa  
+permit | ECHO_Facilities$Facility.ID | ECHO_Facilities$CWPPermitTypeDesc | ECHO_Facilities$CWPName | ECHO_Facilities$CWPPermitTypeDesc | ECHO_Facilities$CWPPermitStatusDesc | ECHO_Facilities$CWPEffectiveDate | ECHO_Facilities$CWPExpirationDate | ECHO_Facilities$Facility.ID | agency.adminid  
 
 ### Permit date Mapping:
 ECHO | VAHydro
 --- | ---
 CWPEffectiveDate | startdate
-ExpDate | enddate
+CWPExpirationDate | enddate
+
+### Permit ftype:
+ECHO | VAHydro
+--- | --- |
+National Pollutant Discharge Elimination System (NPDES) Permit | npdes_ip
+General Permit Covered Facility | npdes_gp
 
 ### Permit fstatus Mapping:
 ECHO (Status) | VAHydro (fstatus)
@@ -24,8 +35,6 @@ Effective; Compliance Tracking Partially Off | active
 Terminated; Compliance Tracking Off | revoked
 Not Needed | unknown
 NA | unknown
-
-_Let me know if any other ECHO statuses crop up!_
 
 
 <br/><br/>
@@ -75,6 +84,12 @@ echo_VA0002585 | reachcode_rad | reachcode_rad |  |  | 02080203000393 |  |
 hydrocode | varkey | propname | propvalue | proptext | propcode | startdate | enddate
 --- | ---  | ---  | --- | ---  | --- | ---  | --- 
 echo_VA0002585 | impair_cause | impair_cause |  | PATHOGENS |  |  | 
+
+6. **Design Flow**
+
+hydrocode | varkey | propname | propvalue | proptext | propcode | startdate | enddate
+--- | ---  | ---  | --- | ---  | --- | ---  | --- 
+echo_VA0002585 | design_flow | design_flow | value here |  |  |  | 
 
 <br/><br/>
 
