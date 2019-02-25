@@ -1,9 +1,44 @@
 [MAPPING DIAGRAMS FOR REFERENCE](https://github.com/connorb5/USGS_Consumptive_Use/wiki/ECHO----VAHydro-Mapping)
 
-## ECHO Facility Search:
-"Facility.ID"|"CWPName"|"CWPStreet"|"CWPCity"|"CWPState"|"CWPCounty"|"FacDerivedHuc"|"FacFIPSCode"|"CWPSICCodes"|"CWPNAICSCodes"|"FacLat"|"FacLong"|"CWPTotalDesignFlowNmbr"|"CWPActualAverageFlowNmbr"|"CWPFacilityTypeIndicator"|"CWPPermitStatusDesc"|"IssuingAgency"|"CWPPermitTypeDesc"|"CWPEffectiveDate"|"CWPExpirationDate"|"CWPStatus"|"CWPE90Cnt"|"CWPInspectionCount"|"CWPDateLastInspection"|"CWPCsoFlag"|"CWPCsoOutfalls"|"CWPStateWaterBodyCode"|"CWPStateWaterBodyName"|"RadGnisName"|"RadReachcode"|"AttainsStateCauses"|
---- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | 
-1|2|3|4|5|10|14|15|21|22|23|24|25|26|27|60|61|63|65|67|84|91|95|97|204|205|206|207|209|210|224
+## [ECHO CWA REST Services: Facility Search - Water:](https://echo.epa.gov/tools/web-services/facility-search-water)
+
+Parameters that were queried in get_facilities REST service:
+
+Parameter | qcolumn
+--- | --- |
+"Facility.ID"| 1|
+"CWPName"| 2
+"CWPStreet"| 3
+"CWPCity"|4
+"CWPState"|5
+"CWPCounty"|10
+"FacDerivedHuc"|14
+"FacFIPSCode"|15
+"CWPSICCodes"|21
+"CWPNAICSCodes"|22
+"FacLat"|23
+"FacLong"|24
+"CWPTotalDesignFlowNmbr"|25
+"CWPActualAverageFlowNmbr"|26
+"CWPFacilityTypeIndicator"|27
+"CWPPermitStatusDesc"|60
+"IssuingAgency"|61
+"CWPPermitTypeDesc"|63
+"CWPEffectiveDate"|65
+"CWPExpirationDate"|67
+"CWPStatus"|84
+"CWPE90Cnt"|91
+"CWPInspectionCount"|95
+"CWPDateLastInspection"|97
+"CWPCsoFlag"|204
+"CWPCsoOutfalls"|205
+"CWPStateWaterBodyCode"|206
+"CWPStateWaterBodyName"|207
+"RadGnisName"|209
+"RadReachcode"|210
+"AttainsStateCauses"|224
+
+
 
 ## 1. Import Permits:
 ### dH Adminreg Feature Mapping:
