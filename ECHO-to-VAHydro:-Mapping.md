@@ -2,7 +2,7 @@
 
 ## [ECHO CWA REST Services: Facility Search - Water:](https://echo.epa.gov/tools/web-services/facility-search-water)
 
-Parameters that were queried in get_facilities REST service (stored in dataframe named ECHO_Facilities):
+Parameters that were queried in get_facilities REST service (stored in dataframe named _ECHO_Facilities_):
 
 Parameter | qcolumn
 | --- | --- |
