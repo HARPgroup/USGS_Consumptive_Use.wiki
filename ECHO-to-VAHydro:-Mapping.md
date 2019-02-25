@@ -38,13 +38,21 @@ Parameter | qcolumn
 "RadReachcode"|210
 "AttainsStateCauses"|224
 
+****
 
+## 1. Import Agency:
+### dH Agency Adminreg Feature
+bundle | ftype | admincode
+--- | --- | --- |
+authority | federal_enviro_agency | epa
 
-## 1. Import Permits:
+****
+
+## 2. Import Permits:
 ### dH Adminreg Feature Mapping:
 bundle | admincode | description | name | ftype | fstatus | startdate | enddate | permit_id | dh_link_admin_reg_issuer
 --- | --- | --- | --- | --- | --- | --- | --- | --- | --- 
-permit | ECHO_Facilities$Facility.ID | ECHO_Facilities$CWPPermitTypeDesc | ECHO_Facilities$CWPName | ECHO_Facilities$CWPPermitTypeDesc | ECHO_Facilities$CWPPermitStatusDesc | ECHO_Facilities$CWPEffectiveDate | ECHO_Facilities$CWPExpirationDate | ECHO_Facilities$Facility.ID | agency.adminid  
+permit | ECHO_Facilities$Facility.ID | ECHO_Facilities$CWPPermitTypeDesc | ECHO_Facilities$CWPName | ECHO_Facilities$CWPPermitTypeDesc | ECHO_Facilities$CWPPermitStatusDesc | ECHO_Facilities$CWPEffectiveDate | ECHO_Facilities$CWPExpirationDate | ECHO_Facilities$Facility.ID | agency.adminid (after importing agency feature)
 
 ### Permit date Mapping:
 ECHO | VAHydro
@@ -72,15 +80,15 @@ Not Needed | unknown
 NA | unknown
 
 
-<br/><br/>
+****
 
 ## 2. Import Facilities:
 ### Facility dH Feature Mapping:
 bundle | name | ftype | hydrocode | fstatus | wkt_geom | address1 | city | dh_link_admin_location
 --- | --- | --- | --- | --- | --- | --- | --- | ---
-facility | FCWA - LORTON WATER TREATMENT PLANT | wwtp |  echo_VA0002585 | active | POINT (-77.256377 38.693388) | 9800 OX RD | LORTON | VA0002585
+facility | ECHO_Facilities$CWPName | pattern recognition off of CWPName | paste0("echo_",ECHO_Facilities$Facility.ID) | ECHO_Facilities$CWPPermitStatusDesc | paste0('POINT (', ECHO_Facilities$FacLong, ' ', ECHO_Facilities$FacLat,')' | ECHO_Facilities$CWPStreet | ECHO_Facilities$CWPCity | permit.adminid$adminid[match(permit.adminid$admincode,facilities$dh_link_admin_location)]
 
-<br/><br/>
+****
 
 ## 3. Import Facility Metadata:
 ### Facility dH Property Mapping:
@@ -88,53 +96,75 @@ facility | FCWA - LORTON WATER TREATMENT PLANT | wwtp |  echo_VA0002585 | active
 
 hydrocode | varkey | propname | propvalue | proptext | propcode | startdate | enddate
 --- | ---  | ---  | --- | ---  | --- | ---  | --- 
-echo_VA0002585 | last_inspect | last_inspect |  |  |  | 6/28/2017 | 
+paste0("echo_",ECHO_Facilities$Facility.ID) | last_inspect | last_inspect |  |  |  | ECHO_Facilities$CWPDateLastInspection | 
 
 2. **Logical combined sewer system value**
 
 hydrocode | varkey | propname | propvalue | proptext | propcode | startdate | enddate
 --- | ---  | ---  | --- | ---  | --- | ---  | --- 
-echo_VA0002585 | css | css |  |  | Yes |  | 
+paste0("echo_",ECHO_Facilities$Facility.ID) | css | css |  |  | ECHO_Facilities$CWPCsoFlag |  | 
 
 3. **Number of upstream outfalls**
 
 hydrocode | varkey | propname | propvalue | proptext | propcode | startdate | enddate
 --- | ---  | ---  | --- | ---  | --- | ---  | --- 
-echo_VA0002585 | cwp_cso_outfalls | cwp_cso_outfalls | 42 |  |  |  | 
+paste0("echo_",ECHO_Facilities$Facility.ID) | cwp_cso_outfalls | cwp_cso_outfalls | ECHO_Facilities$CWPCsoOutfalls |  |  |  | 
 
 4. **Receiving waterbody USGS name**
 
 hydrocode | varkey | propname | propvalue | proptext | propcode | startdate | enddate
 --- | ---  | ---  | --- | ---  | --- | ---  | --- 
-echo_VA0002585 | wb_gnis_name | wb_gnis_name |  |  | James River |  | 
+paste0("echo_",ECHO_Facilities$Facility.ID) | wb_gnis_name | wb_gnis_name |  |  | ECHO_Facilities$RadGnisName |  | 
 
 5. **USGS reach code**
 
 hydrocode | varkey | propname | propvalue | proptext | propcode | startdate | enddate
 --- | ---  | ---  | --- | ---  | --- | ---  | --- 
-echo_VA0002585 | reachcode_rad | reachcode_rad |  |  | 02080203000393 |  | 
+paste0("echo_",ECHO_Facilities$Facility.ID) | reachcode_rad | reachcode_rad |  |  | ECHO_Facilities$RadReachcode |  | 
 
 6. **Stressors that are causing impairment**
 
 hydrocode | varkey | propname | propvalue | proptext | propcode | startdate | enddate
 --- | ---  | ---  | --- | ---  | --- | ---  | --- 
-echo_VA0002585 | impair_cause | impair_cause |  | PATHOGENS |  |  | 
+paste0("echo_",ECHO_Facilities$Facility.ID) | impair_cause | impair_cause |  | ECHO_Facilities$AttainsStateCauses |  |  | 
 
 6. **Design Flow**
 
 hydrocode | varkey | propname | propvalue | proptext | propcode | startdate | enddate
 --- | ---  | ---  | --- | ---  | --- | ---  | --- 
-echo_VA0002585 | design_flow | design_flow | value here |  |  |  | 
+paste0("echo_",ECHO_Facilities$Facility.ID) | design_flow | design_flow | ECHO_Facilities$DesignFlow_mgd |  |  |  | 
 
-<br/><br/>
+****
 
 ## 4. Import Release Points
+
+Outfalls are found after using the ECHO EFF REST Services: Effluent Charts-Discharge Monitoring Reports, using the list of facilities generated from the ECHO Facility Search REST service.
 
 * **_Release Points_**
 
 bundle | name | ftype | hydrocode | fstatus | wkt_geom | dh_link_facility_mps
 --- | --- | --- | --- | --- | --- | ---
-transfer | TO DC0022004001 | release |  vahydro_DC0022004001 | active | POINT (38.81953 -77.04167) | echo_DC0022004
+transfer | paste0('TO ',ECHO_Outfalls$OutfallID) | release | paste0('vahydro_',ECHO_Outfalls$OutfallID) | ifelse(ECHO_Outfalls$OutfallID%in%gsub("echo_","", as.character(timeseries$hydrocode)),'active','inactive') | paste0('POINT (',long[i],' ',lat[i],')') | facility.hydroid$hydroid[match(releasepoint$dh_link_facility_mps,facility.hydroid$hydrocode)] (dependent on facility import)
+
+wkt_geom generation (use outfall coordinates. If not available, use facility level coordinates):
+
+`for (i in 1:length(releasepoint$bundle)){
+  print(paste("Processing Release Point ",i," of ", length(releasepoint$hydrocode)))
+  if(!is.na(ECHO_Facilities$FacLat[ECHO_Facilities$Facility.ID==ECHO_Outfalls$Facility.ID[i]]) & !is.na(ECHO_Facilities$FacLong[ECHO_Facilities$Facility.ID==ECHO_Outfalls$Facility.ID[i]])){
+    releasepoint$dh_geofield[i]<-paste0('POINT (',ECHO_Facilities$FacLong[ECHO_Facilities$Facility.ID==ECHO_Outfalls$Facility.ID[i]],' ',ECHO_Facilities$FacLat[ECHO_Facilities$Facility.ID==ECHO_Outfalls$Facility.ID[i]],')')
+  } else {
+    lat<-ECHO_Outfalls$Latitude[ECHO_Outfalls$Facility.ID==ECHO_Outfalls$Facility.ID[i]]
+    long<-ECHO_Outfalls$Longitude[ECHO_Outfalls$Facility.ID==ECHO_Outfalls$Facility.ID[i]]
+    for (i in 1:length(lat)){
+      if(!is.na(lat[i]) & !is.na(long[i])){
+        releasepoint$dh_geofield[i]<-paste0('POINT (',long[i],' ',lat[i],')')
+        break
+      } else {
+        releasepoint$dh_geofield[i]<-'NULL'
+      }
+    }
+  }
+} `
 
 ## 5. Import Outfalls:
 
