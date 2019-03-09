@@ -21,6 +21,7 @@
 * [Flagging Mechanisms: VWUDS Database]
 * [ECHO QAQC Script]
 * [VWUDS QAQC Script]
+* [Outfall Types]
 
 #### Matched Facilities
 * [VPDES-VWUDS Matches]
@@ -124,3 +125,5 @@
 [Mann_Kendall]:https://github.com/mccartma/USGS_Consumptive_Use/blob/master/Code/Mann_Kendall.R
 
 [Matching Script]:https://github.com/mccartma/USGS_Consumptive_Use/blob/master/Code/Facility_Matching.R
+
+[Outfall Types]:https://github.com/mccartma/USGS_Consumptive_Use/wiki/Outfall-Types
