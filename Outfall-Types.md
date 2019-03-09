@@ -1,4 +1,5 @@
 "OutfallID"|"Outfall_Type"|"Hydrocode"|"Facility_Name"|"Outfall_Longitude"|"Outfall_Latitude"|"City"|"County"|"Use_Type"|"Permit_Status"
+|---|---|---|---|---|---|---|---|---|---|
 "DC0022004001"|"EXO"|"DC0022004"|"MIRANT POTOMAC RIVER L.L.C."|-77.04167|38.81953|"ALEXANDRIA"|"District of Columbia"|"Energy"|"Terminated"
 "DC0022004101"|"EXO"|"DC0022004"|"MIRANT POTOMAC RIVER L.L.C."|-77.04167|38.81953|"ALEXANDRIA"|"District of Columbia"|"Energy"|"Terminated"
 "DC0022004102"|"EXO"|"DC0022004"|"MIRANT POTOMAC RIVER L.L.C."|-77.04167|38.81953|"ALEXANDRIA"|"District of Columbia"|"Energy"|"Terminated"
