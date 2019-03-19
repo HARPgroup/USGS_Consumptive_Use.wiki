@@ -5,6 +5,9 @@
 ### **Current Focus**
 * [Workflow (Dec 2018 thru Feb 2019)](https://github.com/mccartma/USGS_Consumptive_Use/wiki/Workflow-(Dec-2018-thru-Feb-2019))
 
+### **Energy Facilities**
+* [Fuel-Type]:https://github.com/mccartma/USGS_Consumptive_Use/wiki/Energy-Fuel-Types
+
 ***
 ### **Data Sources**
 #### Discharges
