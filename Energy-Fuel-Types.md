@@ -1,5 +1,5 @@
 VPDES |	VWUDS	| Name	| Net Generating Capacity (MW)	| Fuel Facts	| Fuel-Type
-|---|---|---|---|---|---|		
+|--|--|----|--|---------------------------------------|---|		
 DC0022004|74082|	Mirant Potomac River L.L.C.|	514|	Coal-fired power station. Plant shutdown in October 2012 after heavy opposition from environmentalist activists| 	Coal								
 VA0000370|72173|	Apco - Glen Lyn|	338|	Coal-fired. Asked to be dismantled in 2016 because converting to natural gas would “not be cost effective”. Stopped operations in April of 2015 because they couldn’t comply with new EPA standards for mercury	|	Coal					
 VA0001015|72546	|American Electric Power - Clinch River Plant|	470|	Originally built as coal-fueled. This generator was taken offline in 2015 and replaced with natural gas.|	Combination Fossil		
