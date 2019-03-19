@@ -3,10 +3,7 @@ VPDES |	VWUDS	| Name	| Net Generating Capacity (MW)	| Fuel Facts	| Fuel-Type
 DC0022004|74082|	Mirant Potomac River L.L.C.|	514|	Coal-fired power station. Plant shutdown in October 2012 after heavy opposition from environmentalist activists| 	Coal								
 VA0000370|72173|	Apco - Glen Lyn|	338|	Coal-fired. Asked to be dismantled in 2016 because converting to natural gas would “not be cost effective”. Stopped operations in April of 2015 because they couldn’t comply with new EPA standards for mercury	|	Coal					
 VA0001015|72546	|American Electric Power - Clinch River Plant|	470|	Originally built as coal-fueled. This generator was taken offline in 2015 and replaced with natural gas.|	Combination Fossil		
-VA0002071|73170|Dominion - Possum Point Power Station|	1,661 |	* Powers 415,000 homes 4 units:			
-* 				2 use natural gas (converted in 2003)			
-* 				1 uses oil			
-* 				1 uses natural gas and no. 2 oil	|	Combination Fossil						
+VA0002071|73170|Dominion - Possum Point Power Station|	1,661 |	Powers 415,000 homes 4 units:	2 use natural gas (converted in 2003)	1 uses oil 1 uses natural gas and no. 2 oil	|	Combination Fossil						
 VA0004090|67224|Dominion Energy- Surry And Gravel Neck Stations| "Surry: 1,676"	Gravel Neck:368 |  Powers 420,000 homes 14% production of Virginia’s Electricity| Nuclear				
 VA0004103|72566|Dominion - Yorktown Power Station|"1,141"|3 units: 2 use coal 1 uses oil and only as peaking unit|	Combination Fossil								
 VA0004138|73872	| Dominion - Bremo Power Station|227|	Converted from coal to natural gas in 2014 (53.4 million for this)	-reason for conversion was a part of air permit for Virginia City Hybrid Energy Center|Combination Fossil								
