@@ -187,6 +187,34 @@ wkt_geom generation:
   }
 }`
 
+## 6a. Import Outfall Properties
+
+* **_Outfalls_** (propcodes: outfall, stormwater, cooling,internal,internal_sum)
+
+**Stormwater**
+
+bundle | featureid | entity_type | varkey | propname | propvalue| proptext | propcode
+--- | --- | --- | --- | --- | --- | --- | ---
+dh_properties | *hydroid of outfall* | dh_feature | vpdes_outfall_type | vpdes_outfall_type | | Outfall that tracks stormwater discharge through municipal separate storm sewer systems (MS4) | stormwater 
+
+**Cooling**
+
+bundle | featureid | entity_type | varkey | propname | propvalue| proptext | propcode
+--- | --- | --- | --- | --- | --- | --- | ---
+dh_properties | *hydroid of outfall* | dh_feature | vpdes_outfall_type | vpdes_outfall_type | | Power station cooling water outfall | cooling
+
+**Internal**
+
+bundle | featureid | entity_type | varkey | propname | propvalue| proptext | propcode
+--- | --- | --- | --- | --- | --- | --- | ---
+dh_properties | *hydroid of outfall* | dh_feature | vpdes_outfall_type | vpdes_outfall_type | | Outfall that monitors waste streams within a facility before being discharged. | internal
+
+**Internal Sum**
+
+bundle | featureid | entity_type | varkey | propname | propvalue| proptext | propcode
+--- | --- | --- | --- | --- | --- | --- | ---
+dh_properties | *hydroid of outfall* | dh_feature | vpdes_outfall_type | vpdes_outfall_type | | Outfall that monitors the cumulative waste streams within a facility before being discharged. | internal_sum
+
 ## 7. Import Conveyances:
 
 * **_Conveyances_**
