@@ -6,10 +6,10 @@ Parameters that were queried in get_facilities REST service (stored in dataframe
 
 Parameter | qcolumn
 | --- | --- |
-"Facility.ID"| 1|
-"CWPName"| 2
-"CWPStreet"| 3
-"CWPCity"|4
+"Facility.ID"| 2| Renamed as SourceID
+"CWPName"| 1
+"CWPStreet"| 3 
+"CWPCity"|4 
 "CWPState"|5
 "CWPCounty"|10
 "FacDerivedHuc"|14
@@ -21,11 +21,11 @@ Parameter | qcolumn
 "CWPTotalDesignFlowNmbr"|25
 "CWPActualAverageFlowNmbr"|26
 "CWPFacilityTypeIndicator"|27
-"CWPPermitStatusDesc"|60
-"IssuingAgency"|61
-"CWPPermitTypeDesc"|63
-"CWPEffectiveDate"|65
-"CWPExpirationDate"|67
+"CWPPermitStatusDesc"|61
+"IssuingAgency"|63
+"CWPPermitTypeDesc"|65
+"CWPEffectiveDate"|67
+"CWPExpirationDate"|69
 "CWPStatus"|84
 "CWPE90Cnt"|91
 "CWPInspectionCount"|95
