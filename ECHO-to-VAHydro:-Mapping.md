@@ -70,14 +70,13 @@ General Permit Covered Facility | npdes_gp
 ECHO (Status) | VAHydro (fstatus)
 --- | ---
 Effective | active
-Terminated | revoked
-Compliance Tracking Off | active
 Admin Continued | active
+Terminated | revoked
 Expired | expired
-Effective; Compliance Tracking Partially Off | active
-Terminated; Compliance Tracking Off | revoked
 Not Needed | unknown
 NA | unknown
+Denied | unknown
+Pending | unknown
 
 
 ****
