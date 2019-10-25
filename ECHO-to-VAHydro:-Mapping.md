@@ -6,8 +6,8 @@ Parameters that were queried in get_facilities REST service (stored in dataframe
 
 Parameter | qcolumn
 | --- | --- |
-"Facility.ID"| 2| Renamed as SourceID
 "CWPName"| 1
+"SourceID"| 2
 "CWPStreet"| 3 
 "CWPCity"|4 
 "CWPState"|5
