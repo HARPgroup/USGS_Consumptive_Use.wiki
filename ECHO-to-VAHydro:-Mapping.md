@@ -93,45 +93,45 @@ facility | ECHO_Facilities$CWPName | pattern recognition off of CWPName | paste0
 ### Facility dH Property Mapping:
 1. **Last date permit was inspected on-site**
 
-hydrocode | varkey | propname | propvalue | proptext | propcode | startdate | enddate
---- | ---  | ---  | --- | ---  | --- | ---  | --- 
-paste0("echo_",ECHO_Facilities$Facility.ID) | last_inspect | last_inspect |  |  |  | ECHO_Facilities$CWPDateLastInspection | 
+bundle | entity_type | featureid | hydrocode | varkey | propname | propvalue | proptext | propcode | startdate | enddate
+--- | ---  | ---  | --- | ---  | ---  | --- | ---  | --- | ---  | --- 
+'dh_properties' | 'dh_feature' | as.character(facility$hydroid) | paste0("echo_",ECHO_Facilities$Facility.ID) | last_inspect | last_inspect |  |  |  | ECHO_Facilities$CWPDateLastInspection | 
 
 2. **Logical combined sewer system value**
 
-hydrocode | varkey | propname | propvalue | proptext | propcode | startdate | enddate
---- | ---  | ---  | --- | ---  | --- | ---  | --- 
-paste0("echo_",ECHO_Facilities$Facility.ID) | css | css |  |  | ECHO_Facilities$CWPCsoFlag |  | 
+bundle | entity_type | featureid | hydrocode | varkey | propname | propvalue | proptext | propcode | startdate | enddate
+--- | ---  | ---  | --- | ---  | ---  | --- | ---  | --- | ---  | --- 
+'dh_properties' | 'dh_feature' | as.character(facility$hydroid) | paste0("echo_",ECHO_Facilities$Facility.ID) | css | css |  |  | ECHO_Facilities$CWPCsoFlag |  | 
 
 3. **Number of upstream outfalls**
 
-hydrocode | varkey | propname | propvalue | proptext | propcode | startdate | enddate
---- | ---  | ---  | --- | ---  | --- | ---  | --- 
-paste0("echo_",ECHO_Facilities$Facility.ID) | cwp_cso_outfalls | cwp_cso_outfalls | ECHO_Facilities$CWPCsoOutfalls |  |  |  | 
+bundle | entity_type | featureid | hydrocode | varkey | propname | propvalue | proptext | propcode | startdate | enddate
+--- | ---  | ---  | --- | ---  | ---  | --- | ---  | --- | ---  | --- 
+'dh_properties' | 'dh_feature' | as.character(facility$hydroid) | paste0("echo_",ECHO_Facilities$Facility.ID) | cwp_cso_outfalls | cwp_cso_outfalls | ECHO_Facilities$CWPCsoOutfalls |  |  |  | 
 
 4. **Receiving waterbody USGS name**
 
-hydrocode | varkey | propname | propvalue | proptext | propcode | startdate | enddate
---- | ---  | ---  | --- | ---  | --- | ---  | --- 
-paste0("echo_",ECHO_Facilities$Facility.ID) | wb_gnis_name | wb_gnis_name |  |  | ECHO_Facilities$RadGnisName |  | 
+bundle | entity_type | featureid | hydrocode | varkey | propname | propvalue | proptext | propcode | startdate | enddate
+--- | ---  | ---  | --- | ---  | ---  | --- | ---  | --- | ---  | --- 
+'dh_properties' | 'dh_feature' | as.character(facility$hydroid) | paste0("echo_",ECHO_Facilities$Facility.ID) | wb_gnis_name | wb_gnis_name |  |  | ECHO_Facilities$RadGnisName |  | 
 
 5. **USGS reach code**
 
-hydrocode | varkey | propname | propvalue | proptext | propcode | startdate | enddate
---- | ---  | ---  | --- | ---  | --- | ---  | --- 
-paste0("echo_",ECHO_Facilities$Facility.ID) | reachcode_rad | reachcode_rad |  |  | ECHO_Facilities$RadReachcode |  | 
+bundle | entity_type | featureid | hydrocode | varkey | propname | propvalue | proptext | propcode | startdate | enddate
+--- | ---  | ---  | --- | ---  | ---  | --- | ---  | --- | ---  | --- 
+'dh_properties' | 'dh_feature' | as.character(facility$hydroid) | paste0("echo_",ECHO_Facilities$Facility.ID) | reachcode_rad | reachcode_rad |  |  | ECHO_Facilities$RadReachcode |  | 
 
 6. **Stressors that are causing impairment**
 
-hydrocode | varkey | propname | propvalue | proptext | propcode | startdate | enddate
---- | ---  | ---  | --- | ---  | --- | ---  | --- 
-paste0("echo_",ECHO_Facilities$Facility.ID) | impair_cause | impair_cause |  | ECHO_Facilities$AttainsStateCauses |  |  | 
+bundle | entity_type | featureid | hydrocode | varkey | propname | propvalue | proptext | propcode | startdate | enddate
+--- | ---  | ---  | --- | ---  | ---  | --- | ---  | --- | ---  | --- 
+'dh_properties' | 'dh_feature' | as.character(facility$hydroid) | paste0("echo_",ECHO_Facilities$Facility.ID) | impair_cause | impair_cause |  | ECHO_Facilities$AttainsStateCauses |  |  | 
 
 6. **Design Flow**
 
-hydrocode | varkey | propname | propvalue | proptext | propcode | startdate | enddate
---- | ---  | ---  | --- | ---  | --- | ---  | --- 
-paste0("echo_",ECHO_Facilities$Facility.ID) | design_flow | design_flow | ECHO_Facilities$DesignFlow_mgd |  |  |  | 
+bundle | entity_type | featureid | hydrocode | varkey | propname | propvalue | proptext | propcode | startdate | enddate
+--- | ---  | ---  | --- | ---  | ---  | --- | ---  | --- | ---  | --- 
+'dh_properties' | 'dh_feature' | as.character(facility$hydroid) | paste0("echo_",ECHO_Facilities$Facility.ID) | design_flow | design_flow | ECHO_Facilities$DesignFlow_mgd |  |  |  | 
 
 ****
 
