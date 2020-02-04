@@ -83,9 +83,9 @@ Pending | unknown
 
 ## 3. Import Facilities:
 ### Facility dH Feature Mapping:
-bundle | name | ftype | hydrocode | fstatus | wkt_geom | address1 | city | dh_link_admin_location
---- | --- | --- | --- | --- | --- | --- | --- | ---
-facility | ECHO_Facilities$CWPName | pattern recognition off of CWPName | paste0("echo_",ECHO_Facilities$Facility.ID) | ECHO_Facilities$CWPPermitStatusDesc | paste0('POINT (', ECHO_Facilities$FacLong, ' ', ECHO_Facilities$FacLat,')' | ECHO_Facilities$CWPStreet | ECHO_Facilities$CWPCity | permit.adminid$adminid[match(permit.adminid$admincode,facilities$dh_link_admin_location)]
+bundle | name | ftype | hydrocode | fstatus | wkt_geom | address1 | city | dh_link_admin_location | dh_link_admin_fa_usafips
+--- | --- | --- | --- | --- | --- | --- | --- | --- | ---
+facility | ECHO_Facilities$CWPName | pattern recognition off of CWPName | paste0("echo_",ECHO_Facilities$Facility.ID) | ECHO_Facilities$CWPPermitStatusDesc | paste0('POINT (', ECHO_Facilities$FacLong, ' ', ECHO_Facilities$FacLat,')' | ECHO_Facilities$CWPStreet | ECHO_Facilities$CWPCity | permit.adminid$adminid[match(permit.adminid$admincode,facilities$dh_link_admin_location)] | 51107
 
 ****
 
